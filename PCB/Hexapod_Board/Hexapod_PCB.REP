@@ -1,5 +1,5 @@
 Teardrop Report Hexapod_PCB.PcbDoc
-On 12/3/2026 at 5:36:17 PM
+On 12/3/2026 at 11:08:17 PM
 
 Pads visited                : 831
 
@@ -7,8 +7,48 @@ Vias visited                : 577
 
 Pad teardrops failed : 0
 
-Pad U8-GND(92.5mm,80.298mm) on Top Layer
+Pad U20-3(45.595mm,94.75mm) on Top Layer
+Pad U20-2(45.595mm,95.25mm) on Top Layer
+Pad U20-5(48.405mm,94.25mm) on Top Layer
+Pad U20-4(45.595mm,94.25mm) on Top Layer
+Pad U20-7(48.405mm,95.25mm) on Top Layer
+Pad U20-8(48.405mm,95.75mm) on Top Layer
+Pad U20-6(48.405mm,94.75mm) on Top Layer
+Pad U20-1(45.595mm,95.75mm) on Top Layer
+Pad TP4-TP(56.25mm,2mm) on Top Layer
+Pad TP5-TP(34.5mm,20mm) on Top Layer
+Pad SW4-2(56.3mm,36.5mm) on Top Layer
+Pad SW4-1(65.2mm,36.5mm) on Top Layer
+Pad TP3-TP(71.55mm,1.25mm) on Top Layer
+Pad U21-1(45.595mm,90.75mm) on Top Layer
+Pad U21-6(48.405mm,89.75mm) on Top Layer
+Pad U21-8(48.405mm,90.75mm) on Top Layer
+Pad U21-7(48.405mm,90.25mm) on Top Layer
+Pad U21-4(45.595mm,89.25mm) on Top Layer
+Pad U21-5(48.405mm,89.25mm) on Top Layer
+Pad U21-2(45.595mm,90.25mm) on Top Layer
+Pad U21-3(45.595mm,89.75mm) on Top Layer
+Pad U2-8(41.015mm,13mm) on Top Layer
+Pad U2-7(41.015mm,13.5mm) on Top Layer
+Pad U2-2(42.485mm,13.5mm) on Top Layer
+Pad U2-1(42.485mm,13mm) on Top Layer
+Pad U2-6(41.015mm,14mm) on Top Layer
+Pad U2-5(41.015mm,14.5mm) on Top Layer
+Pad U2-3(42.485mm,14mm) on Top Layer
+Pad U2-4(42.485mm,14.5mm) on Top Layer
+Pad U3-5(49.55mm,28.005mm) on Top Layer
+Pad U3-1(49.55mm,25.495mm) on Top Layer
+Pad U3-3(51.45mm,25.495mm) on Top Layer
+Pad U3-4(51.45mm,28.005mm) on Top Layer
+Pad U3-2(50.5mm,25.495mm) on Top Layer
+Pad U4-4(43.95mm,28.005mm) on Top Layer
+Pad U4-3(43.95mm,25.495mm) on Top Layer
+Pad U4-5(42.05mm,28.005mm) on Top Layer
+Pad U4-1(42.05mm,25.495mm) on Top Layer
+Pad U4-2(43mm,25.495mm) on Top Layer
+Pad SW3-2(89.325mm,81.25mm) on Top Layer
 Pad SW3-1(85.175mm,81.25mm) on Top Layer
+Pad U8-GND(92.5mm,80.298mm) on Top Layer
 Pad SW6-4(85.175mm,77.825mm) on Top Layer
 Pad SW6-3(89.325mm,77.825mm) on Top Layer
 Pad C46-1(93mm,75.285mm) on Top Layer
@@ -84,10 +124,8 @@ Pad C18-1(53.5mm,28.685mm) on Top Layer
 Pad C5-1(57.185mm,19.75mm) on Top Layer
 Pad C84-1(55mm,17.818mm) on Top Layer
 Pad C81-1(50.25mm,96.185mm) on Top Layer
-Pad U20-2(45.595mm,95.25mm) on Top Layer
 Pad C80-1(43.75mm,95.435mm) on Top Layer
 Pad C83-1(50.25mm,91.185mm) on Top Layer
-Pad U21-2(45.595mm,90.25mm) on Top Layer
 Pad C82-1(43.75mm,90.435mm) on Top Layer
 Pad C49-1(38.965mm,86.75mm) on Top Layer
 Pad C77-1(34.965mm,88.5mm) on Top Layer
@@ -123,7 +161,6 @@ Pad C68-2(4.95mm,44mm) on Top Layer
 Pad C21-1(51.818mm,30.75mm) on Top Layer
 Pad C22-1(51.035mm,32.75mm) on Top Layer
 Pad C19-1(51.818mm,21.25mm) on Top Layer
-Pad U3-2(50.5mm,25.495mm) on Top Layer
 Pad C20-1(51.035mm,23.25mm) on Top Layer
 Pad C15-1(45.5mm,33.632mm) on Top Layer
 Pad D3-1(47.5mm,25.3mm) on Top Layer
@@ -135,7 +172,6 @@ Pad C11-1(48.25mm,10.432mm) on Top Layer
 Pad C10-1(45.75mm,10.432mm) on Top Layer
 Pad C27-1(43.535mm,32.75mm) on Top Layer
 Pad C26-1(44.318mm,30.75mm) on Top Layer
-Pad U4-2(43mm,25.495mm) on Top Layer
 Pad D4-1(40mm,25.3mm) on Top Layer
 Pad C25-1(43.535mm,23.25mm) on Top Layer
 Pad C24-1(44.318mm,21.25mm) on Top Layer
@@ -146,20 +182,120 @@ Pad D2-1(32.75mm,25.95mm) on Top Layer
 Pad U15-2(18.255mm,28mm) on Top Layer
 Pad C13-1(38.818mm,20mm) on Top Layer
 Pad C16-1(31.215mm,20mm) on Top Layer
-Pad U2-4(42.485mm,14.5mm) on Top Layer
 Pad R18-1(41mm,10.545mm) on Top Layer
 Pad R19-1(42.25mm,10.545mm) on Top Layer
 Pad R20-1(40.795mm,16.25mm) on Top Layer
 Pad C17-2(39.75mm,10.565mm) on Top Layer
 Pad C62-2(19.95mm,20mm) on Top Layer
 Pad C65-2(4.95mm,20mm) on Top Layer
+Pad U8-1(91.85mm,80.298mm) on Top Layer
+Pad R29-1(86.5mm,72.205mm) on Top Layer
+Pad R28-2(58.75mm,84.705mm) on Top Layer
+Pad C45-2(57.25mm,84.535mm) on Top Layer
+Pad TP11-TP(55.767mm,84.733mm) on Top Layer
+Pad U7-3(61.25mm,89.71mm) on Top Layer
+Pad U17-1(89.4mm,59.25mm) on Top Layer
+Pad U17-2(89.4mm,58.75mm) on Top Layer
+Pad U17-3(89.4mm,58.25mm) on Top Layer
+Pad U17-4(89.4mm,57.75mm) on Top Layer
+Pad U17-9(92.1mm,58.25mm) on Top Layer
+Pad U17-10(92.1mm,58.75mm) on Top Layer
+Pad U17-11(92.1mm,59.25mm) on Top Layer
+Pad U17-12(91.25mm,59.6mm) on Top Layer
+Pad U17-13(90.75mm,59.6mm) on Top Layer
+Pad U17-14(90.25mm,59.6mm) on Top Layer
+Pad U17-5(90.25mm,57.4mm) on Top Layer
+Pad U17-8(92.1mm,57.75mm) on Top Layer
+Pad Y1-1(75.147mm,49.77mm) on Top Layer
+Pad Y1-3(72.353mm,50.23mm) on Top Layer
+Pad SW2-2(88.425mm,52.5mm) on Top Layer
+Pad SW6-1(89.325mm,75.675mm) on Top Layer
+Pad SW6-2(85.175mm,75.675mm) on Top Layer
+Pad U11-19(55.38mm,44.725mm) on Top Layer
+Pad U11-8(61.12mm,48.625mm) on Top Layer
+Pad U11-9(61.12mm,49.275mm) on Top Layer
+Pad U11-11(55.38mm,49.925mm) on Top Layer
+Pad U11-12(55.38mm,49.275mm) on Top Layer
+Pad U11-13(55.38mm,48.625mm) on Top Layer
+Pad U11-14(55.38mm,47.975mm) on Top Layer
+Pad U11-15(55.38mm,47.325mm) on Top Layer
+Pad U11-16(55.38mm,46.675mm) on Top Layer
+Pad U11-17(55.38mm,46.025mm) on Top Layer
+Pad U11-18(55.38mm,45.375mm) on Top Layer
+Pad U11-5(61.12mm,46.675mm) on Top Layer
+Pad U11-6(61.12mm,47.325mm) on Top Layer
+Pad U11-7(61.12mm,47.975mm) on Top Layer
+Pad U11-2(61.12mm,44.725mm) on Top Layer
+Pad U11-3(61.12mm,45.375mm) on Top Layer
+Pad U11-4(61.12mm,46.025mm) on Top Layer
+Pad U11-1(61.12mm,44.075mm) on Top Layer
+Pad U11-20(55.38mm,44.075mm) on Top Layer
+Pad U10-18(55.38mm,55.375mm) on Top Layer
+Pad U10-17(55.38mm,56.025mm) on Top Layer
+Pad U10-16(55.38mm,56.675mm) on Top Layer
+Pad U10-15(55.38mm,57.325mm) on Top Layer
+Pad U10-14(55.38mm,57.975mm) on Top Layer
+Pad U10-13(55.38mm,58.625mm) on Top Layer
+Pad U10-12(55.38mm,59.275mm) on Top Layer
+Pad U10-11(55.38mm,59.925mm) on Top Layer
+Pad U10-9(61.12mm,59.275mm) on Top Layer
+Pad U10-8(61.12mm,58.625mm) on Top Layer
+Pad U10-7(61.12mm,57.975mm) on Top Layer
+Pad U10-6(61.12mm,57.325mm) on Top Layer
+Pad U10-5(61.12mm,56.675mm) on Top Layer
+Pad U10-4(61.12mm,56.025mm) on Top Layer
+Pad U10-3(61.12mm,55.375mm) on Top Layer
+Pad U10-2(61.12mm,54.725mm) on Top Layer
+Pad U10-19(55.38mm,54.725mm) on Top Layer
+Pad U10-1(61.12mm,54.075mm) on Top Layer
+Pad U10-20(55.38mm,54.075mm) on Top Layer
+Pad U9-18(55.38mm,65.375mm) on Top Layer
+Pad U9-17(55.38mm,66.025mm) on Top Layer
+Pad U9-16(55.38mm,66.675mm) on Top Layer
+Pad U9-15(55.38mm,67.325mm) on Top Layer
+Pad U9-14(55.38mm,67.975mm) on Top Layer
+Pad U9-13(55.38mm,68.625mm) on Top Layer
+Pad U9-12(55.38mm,69.275mm) on Top Layer
+Pad U9-11(55.38mm,69.925mm) on Top Layer
+Pad U9-9(61.12mm,69.275mm) on Top Layer
+Pad U9-8(61.12mm,68.625mm) on Top Layer
+Pad U9-7(61.12mm,67.975mm) on Top Layer
+Pad U9-6(61.12mm,67.325mm) on Top Layer
+Pad U9-5(61.12mm,66.675mm) on Top Layer
+Pad U9-4(61.12mm,66.025mm) on Top Layer
+Pad U9-3(61.12mm,65.375mm) on Top Layer
+Pad U9-2(61.12mm,64.725mm) on Top Layer
+Pad U9-19(55.38mm,64.725mm) on Top Layer
+Pad U9-1(61.12mm,64.075mm) on Top Layer
+Pad U9-20(55.38mm,64.075mm) on Top Layer
+Pad R10-2(61.468mm,5mm) on Top Layer
+Pad R10-1(56.032mm,5mm) on Top Layer
+Pad L1-1(34.75mm,12.425mm) on Top Layer
+Pad L1-2(34.75mm,16.575mm) on Top Layer
+Pad Q3-4(72.255mm,16.905mm) on Top Layer
+Pad Q3-7(66.706mm,14.365mm) on Top Layer
+Pad Q3-6(66.706mm,15.635mm) on Top Layer
+Pad Q3-5(68.765mm,15mm) on Top Layer
+Pad Q3-8(66.706mm,13.095mm) on Top Layer
+Pad Q3-5(66.706mm,16.905mm) on Top Layer
+Pad Q3-1(72.255mm,13.095mm) on Top Layer
+Pad Q3-2(72.255mm,14.365mm) on Top Layer
+Pad Q3-3(72.255mm,15.635mm) on Top Layer
+Pad Q1-4(72.255mm,22.905mm) on Top Layer
+Pad Q1-5(68.765mm,21mm) on Top Layer
+Pad Q1-6(66.706mm,21.635mm) on Top Layer
+Pad Q1-5(66.706mm,22.905mm) on Top Layer
+Pad Q1-7(66.706mm,20.365mm) on Top Layer
+Pad Q1-8(66.706mm,19.095mm) on Top Layer
+Pad Q1-3(72.255mm,21.635mm) on Top Layer
+Pad Q1-2(72.255mm,20.365mm) on Top Layer
+Pad Q1-1(72.255mm,19.095mm) on Top Layer
 Pad U7-28(78.75mm,79.55mm) on Top Layer
 Pad U7-26(78.75mm,77.01mm) on Top Layer
 Pad U7-31(78.75mm,83.36mm) on Top Layer
 Pad U7-25(78.75mm,75.74mm) on Top Layer
 Pad U7-34(78.75mm,87.17mm) on Top Layer
 Pad U7-35(78.75mm,88.44mm) on Top Layer
-Pad U7-3(61.25mm,89.71mm) on Top Layer
 Pad U7-4(61.25mm,88.44mm) on Top Layer
 Pad U7-5(61.25mm,87.17mm) on Top Layer
 Pad U7-6(61.25mm,85.9mm) on Top Layer
@@ -188,6 +324,107 @@ Pad U7-33(78.75mm,85.9mm) on Top Layer
 Pad U7-36(78.75mm,89.71mm) on Top Layer
 Pad U7-37(78.75mm,90.98mm) on Top Layer
 Pad U7-2(61.25mm,90.98mm) on Top Layer
+Pad U5-62(70.8mm,57.75mm) on Top Layer
+Pad U5-61(70.8mm,58.25mm) on Top Layer
+Pad U5-59(70.8mm,59.25mm) on Top Layer
+Pad U5-58(70.8mm,59.75mm) on Top Layer
+Pad U5-57(70.8mm,60.25mm) on Top Layer
+Pad U5-56(70.8mm,60.75mm) on Top Layer
+Pad U5-55(70.8mm,61.25mm) on Top Layer
+Pad U5-54(70.8mm,61.75mm) on Top Layer
+Pad U5-53(70.8mm,62.25mm) on Top Layer
+Pad U5-52(70.8mm,62.75mm) on Top Layer
+Pad U5-51(70.8mm,63.25mm) on Top Layer
+Pad U5-50(70.8mm,63.75mm) on Top Layer
+Pad U5-45(74.25mm,66.2mm) on Top Layer
+Pad U5-44(74.75mm,66.2mm) on Top Layer
+Pad U5-43(75.25mm,66.2mm) on Top Layer
+Pad U5-42(75.75mm,66.2mm) on Top Layer
+Pad U5-41(76.25mm,66.2mm) on Top Layer
+Pad U5-40(76.75mm,66.2mm) on Top Layer
+Pad U5-39(77.25mm,66.2mm) on Top Layer
+Pad U5-36(78.75mm,66.2mm) on Top Layer
+Pad U5-35(79.25mm,66.2mm) on Top Layer
+Pad U5-34(79.75mm,66.2mm) on Top Layer
+Pad U5-33(80.25mm,66.2mm) on Top Layer
+Pad U5-29(82.2mm,62.75mm) on Top Layer
+Pad U5-28(82.2mm,62.25mm) on Top Layer
+Pad U5-27(82.2mm,61.75mm) on Top Layer
+Pad U5-26(82.2mm,61.25mm) on Top Layer
+Pad U5-25(82.2mm,60.75mm) on Top Layer
+Pad U5-24(82.2mm,60.25mm) on Top Layer
+Pad U5-23(82.2mm,59.75mm) on Top Layer
+Pad U5-22(82.2mm,59.25mm) on Top Layer
+Pad U5-21(82.2mm,58.75mm) on Top Layer
+Pad U5-20(82.2mm,58.25mm) on Top Layer
+Pad U5-17(82.2mm,56.75mm) on Top Layer
+Pad U5-16(80.25mm,54.8mm) on Top Layer
+Pad U5-11(77.75mm,54.8mm) on Top Layer
+Pad U5-9(76.75mm,54.8mm) on Top Layer
+Pad U5-8(76.25mm,54.8mm) on Top Layer
+Pad U5-6(75.25mm,54.8mm) on Top Layer
+Pad U5-5(74.75mm,54.8mm) on Top Layer
+Pad U5-4(74.25mm,54.8mm) on Top Layer
+Pad U5-3(73.75mm,54.8mm) on Top Layer
+Pad U5-2(73.25mm,54.8mm) on Top Layer
+Pad U5-38(77.75mm,66.2mm) on Top Layer
+Pad U5-37(78.25mm,66.2mm) on Top Layer
+Pad U5-30(82.2mm,63.25mm) on Top Layer
+Pad U5-60(70.8mm,58.75mm) on Top Layer
+Pad U5-15(79.75mm,54.8mm) on Top Layer
+Pad U5-14(79.25mm,54.8mm) on Top Layer
+Pad U5-10(77.25mm,54.8mm) on Top Layer
+Pad U5-7(75.75mm,54.8mm) on Top Layer
+Pad U5-46(73.75mm,66.2mm) on Top Layer
+Pad U5-49(70.8mm,64.25mm) on Top Layer
+Pad U5-13(78.75mm,54.8mm) on Top Layer
+Pad U5-1(72.75mm,54.8mm) on Top Layer
+Pad U5-64(70.8mm,56.75mm) on Top Layer
+Pad U5-19(82.2mm,57.75mm) on Top Layer
+Pad U5-48(72.75mm,66.2mm) on Top Layer
+Pad U5-32(82.2mm,64.25mm) on Top Layer
+Pad C31-2(71.815mm,68.5mm) on Top Layer
+Pad C46-2(93mm,73.715mm) on Top Layer
+Pad C36-2(93mm,67.035mm) on Top Layer
+Pad C33-2(86.75mm,68.145mm) on Top Layer
+Pad C30-2(84.75mm,66.435mm) on Top Layer
+Pad R74-1(81.25mm,74.795mm) on Top Layer
+Pad R77-1(80.455mm,72.25mm) on Top Layer
+Pad R76-1(80.455mm,71mm) on Top Layer
+Pad R75-1(80.455mm,69.75mm) on Top Layer
+Pad C34-2(69.818mm,69mm) on Top Layer
+Pad R6-2(67.545mm,64.75mm) on Top Layer
+Pad U6-2(92.1mm,63.452mm) on Top Layer
+Pad C74-2(93.75mm,57.685mm) on Top Layer
+Pad R73-1(85.455mm,60.75mm) on Top Layer
+Pad C75-2(90.065mm,55.75mm) on Top Layer
+Pad C29-2(84.5mm,56.435mm) on Top Layer
+Pad R7-2(67.545mm,63.25mm) on Top Layer
+Pad C37-2(78.935mm,52.5mm) on Top Layer
+Pad C38-2(79.285mm,51mm) on Top Layer
+Pad C28-2(67mm,54.815mm) on Top Layer
+Pad C32-2(68.25mm,54.815mm) on Top Layer
+Pad C42-2(58.75mm,91.065mm) on Top Layer
+Pad C43-2(56.75mm,91.355mm) on Top Layer
+Pad SB1-1(52.5mm,94.25mm) on Top Layer
+Pad C44-2(57.5mm,89.068mm) on Top Layer
+Pad R28-1(58.75mm,83.795mm) on Top Layer
+Pad SB2-1(52.5mm,87.5mm) on Top Layer
+Pad R61-1(50.25mm,93.295mm) on Top Layer
+Pad C80-2(43.75mm,94.565mm) on Top Layer
+Pad R64-1(50.25mm,88.295mm) on Top Layer
+Pad C82-2(43.75mm,89.565mm) on Top Layer
+Pad SW1-1(66.25mm,48.675mm) on Top Layer
+Pad R33-1(59.455mm,42.25mm) on Top Layer
+Pad U1-6(57mm,21.85mm) on Top Layer
+Pad R5-2(55.455mm,39.75mm) on Top Layer
+Pad C15-2(45.5mm,36.268mm) on Top Layer
+Pad C5-2(56.315mm,19.75mm) on Top Layer
+Pad R17-2(40.795mm,17.5mm) on Top Layer
+Pad C14-2(34.5mm,22.432mm) on Top Layer
+Pad R15-2(32.75mm,22.795mm) on Top Layer
+Pad C16-2(32.785mm,20mm) on Top Layer
+Pad C13-2(36.182mm,20mm) on Top Layer
 Pad FB1-1(55mm,10.39mm) on Top Layer
 Pad C47-1(42.05mm,68mm) on Top Layer
 Pad R12-2(58.25mm,17.295mm) on Top Layer
@@ -203,7 +440,6 @@ Pad C57-2(25.818mm,60.75mm) on Top Layer
 Pad C60-2(40.818mm,60.75mm) on Top Layer
 Pad C61-2(40.535mm,62.75mm) on Top Layer
 Pad C59-1(42.05mm,44mm) on Top Layer
-Pad TP4-TP(56.25mm,2mm) on Top Layer
 Pad C69-2(10.818mm,60.75mm) on Top Layer
 Pad C50-1(27.05mm,68mm) on Top Layer
 Pad C53-1(12.05mm,68mm) on Top Layer
@@ -214,13 +450,11 @@ Pad C52-2(25.535mm,86.75mm) on Top Layer
 Pad C68-1(12.05mm,44mm) on Top Layer
 Pad C54-2(10.818mm,84.75mm) on Top Layer
 Pad C55-2(10.535mm,86.75mm) on Top Layer
-Pad R10-1(56.032mm,5mm) on Top Layer
 Pad C58-2(25.535mm,62.75mm) on Top Layer
 Pad Q2-3(72.5mm,6.505mm) on Top Layer
 Pad Q2-1(71.55mm,3.995mm) on Top Layer
 Pad C4-2(75.25mm,4.035mm) on Top Layer
 Pad R3-2(75.25mm,5.295mm) on Top Layer
-Pad TP3-TP(71.55mm,1.25mm) on Top Layer
 Pad R4-1(71.545mm,2.5mm) on Top Layer
 Pad R1-2(72.455mm,8.25mm) on Top Layer
 Pad C76-2(21.035mm,88.5mm) on Top Layer
@@ -231,150 +465,48 @@ Pad U19-5(24.495mm,90.5mm) on Top Layer
 Pad U18-5(27.005mm,96.5mm) on Top Layer
 Pad C26-2(41.682mm,30.75mm) on Top Layer
 Pad C27-2(41.965mm,32.75mm) on Top Layer
-Pad U4-5(42.05mm,28.005mm) on Top Layer
 Pad SB1-2(52.5mm,96.75mm) on Top Layer
 Pad SB2-2(52.5mm,90mm) on Top Layer
-Pad U17-12(91.25mm,59.6mm) on Top Layer
-Pad U5-20(82.2mm,58.25mm) on Top Layer
 Pad TP9-TP(68.825mm,52.825mm) on Top Layer
 Pad R25-1(68.455mm,58.5mm) on Top Layer
-Pad U5-60(70.8mm,58.75mm) on Top Layer
 Pad SW1-2(66.25mm,52.825mm) on Top Layer
-Pad U5-14(79.25mm,54.8mm) on Top Layer
-Pad U11-8(61.12mm,48.625mm) on Top Layer
-Pad C46-2(93mm,73.715mm) on Top Layer
-Pad C36-2(93mm,67.035mm) on Top Layer
-Pad C33-2(86.75mm,68.145mm) on Top Layer
-Pad C30-2(84.75mm,66.435mm) on Top Layer
-Pad R74-1(81.25mm,74.795mm) on Top Layer
-Pad R77-1(80.455mm,72.25mm) on Top Layer
-Pad R76-1(80.455mm,71mm) on Top Layer
-Pad R75-1(80.455mm,69.75mm) on Top Layer
-Pad C31-2(71.815mm,68.5mm) on Top Layer
-Pad U5-48(72.75mm,66.2mm) on Top Layer
-Pad U5-32(82.2mm,64.25mm) on Top Layer
-Pad C34-2(69.818mm,69mm) on Top Layer
-Pad R6-2(67.545mm,64.75mm) on Top Layer
-Pad U6-2(92.1mm,63.452mm) on Top Layer
-Pad U17-8(92.1mm,57.75mm) on Top Layer
-Pad C74-2(93.75mm,57.685mm) on Top Layer
-Pad U17-5(90.25mm,57.4mm) on Top Layer
-Pad R73-1(85.455mm,60.75mm) on Top Layer
-Pad C75-2(90.065mm,55.75mm) on Top Layer
-Pad C29-2(84.5mm,56.435mm) on Top Layer
-Pad U5-19(82.2mm,57.75mm) on Top Layer
-Pad U5-1(72.75mm,54.8mm) on Top Layer
-Pad R7-2(67.545mm,63.25mm) on Top Layer
-Pad U5-64(70.8mm,56.75mm) on Top Layer
-Pad C37-2(78.935mm,52.5mm) on Top Layer
-Pad C38-2(79.285mm,51mm) on Top Layer
-Pad U5-13(78.75mm,54.8mm) on Top Layer
-Pad C28-2(67mm,54.815mm) on Top Layer
-Pad C32-2(68.25mm,54.815mm) on Top Layer
-Pad C43-2(56.75mm,91.355mm) on Top Layer
-Pad C42-2(58.75mm,91.065mm) on Top Layer
-Pad SB1-1(52.5mm,94.25mm) on Top Layer
-Pad C44-2(57.5mm,89.068mm) on Top Layer
-Pad R28-1(58.75mm,83.795mm) on Top Layer
-Pad SB2-1(52.5mm,87.5mm) on Top Layer
-Pad U20-3(45.595mm,94.75mm) on Top Layer
-Pad R61-1(50.25mm,93.295mm) on Top Layer
-Pad C80-2(43.75mm,94.565mm) on Top Layer
-Pad R64-1(50.25mm,88.295mm) on Top Layer
-Pad U21-3(45.595mm,89.75mm) on Top Layer
-Pad C82-2(43.75mm,89.565mm) on Top Layer
-Pad SW1-1(66.25mm,48.675mm) on Top Layer
-Pad R33-1(59.455mm,42.25mm) on Top Layer
-Pad U1-6(57mm,21.85mm) on Top Layer
-Pad R5-2(55.455mm,39.75mm) on Top Layer
-Pad C15-2(45.5mm,36.268mm) on Top Layer
-Pad C5-2(56.315mm,19.75mm) on Top Layer
-Pad R17-2(40.795mm,17.5mm) on Top Layer
-Pad C14-2(34.5mm,22.432mm) on Top Layer
-Pad TP5-TP(34.5mm,20mm) on Top Layer
-Pad R15-2(32.75mm,22.795mm) on Top Layer
-Pad C16-2(32.785mm,20mm) on Top Layer
-Pad C13-2(36.182mm,20mm) on Top Layer
-Pad L1-2(34.75mm,16.575mm) on Top Layer
-Pad U5-15(79.75mm,54.8mm) on Top Layer
-Pad U11-9(61.12mm,49.275mm) on Top Layer
-Pad U5-7(75.75mm,54.8mm) on Top Layer
 Pad U6-3(92.1mm,61.553mm) on Top Layer
 Pad C35-2(84.5mm,52.435mm) on Top Layer
 Pad TP10-TP(86.25mm,52.5mm) on Top Layer
-Pad SW2-2(88.425mm,52.5mm) on Top Layer
-Pad U5-46(73.75mm,66.2mm) on Top Layer
 Pad U6-1(93.4mm,63.452mm) on Top Layer
-Pad U11-5(61.12mm,46.675mm) on Top Layer
-Pad U5-49(70.8mm,64.25mm) on Top Layer
 Pad U6-4(93.4mm,61.553mm) on Top Layer
-Pad U10-2(61.12mm,54.725mm) on Top Layer
-Pad U5-17(82.2mm,56.75mm) on Top Layer
-Pad U11-6(61.12mm,47.325mm) on Top Layer
-Pad U17-13(90.75mm,59.6mm) on Top Layer
-Pad U5-21(82.2mm,58.75mm) on Top Layer
-Pad U17-4(89.4mm,57.75mm) on Top Layer
-Pad U5-24(82.2mm,60.25mm) on Top Layer
 Pad R6-1(68.455mm,64.75mm) on Top Layer
 Pad U1-5(57mm,26.15mm) on Top Layer
-Pad U5-51(70.8mm,63.25mm) on Top Layer
-Pad U11-2(61.12mm,44.725mm) on Top Layer
 Pad R31-1(82.25mm,72.205mm) on Top Layer
 Pad U8-3(93.15mm,82.197mm) on Top Layer
-Pad U10-3(61.12mm,55.375mm) on Top Layer
-Pad U5-26(82.2mm,61.25mm) on Top Layer
-Pad U11-4(61.12mm,46.025mm) on Top Layer
 Pad R7-1(68.455mm,63.25mm) on Top Layer
 Pad U1-4(57.5mm,26.15mm) on Top Layer
-Pad U5-52(70.8mm,62.75mm) on Top Layer
-Pad TP6-TP(47.75mm,32.75mm) on Top Layer
+Pad TP6-TP(48mm,32.75mm) on Top Layer
 Pad C73-2(53mm,43.935mm) on Top Layer
 Pad D8-1(82mm,34.8mm) on Top Layer
 Pad C71-2(53mm,63.935mm) on Top Layer
-Pad U11-20(55.38mm,44.075mm) on Top Layer
 Pad C72-2(53mm,53.935mm) on Top Layer
-Pad U10-20(55.38mm,54.075mm) on Top Layer
-Pad U9-20(55.38mm,64.075mm) on Top Layer
 Pad C21-2(49.182mm,30.75mm) on Top Layer
 Pad C22-2(49.465mm,32.75mm) on Top Layer
 Pad R22-2(47.5mm,28.205mm) on Top Layer
-Pad U3-5(49.55mm,28.005mm) on Top Layer
 Pad R9-2(54.545mm,41mm) on Top Layer
 Pad C7-2(54.565mm,42.25mm) on Top Layer
 Pad U1-3(58mm,26.15mm) on Top Layer
 Pad R11-1(67.545mm,62mm) on Top Layer
 Pad R5-1(54.545mm,39.75mm) on Top Layer
-Pad U10-4(61.12mm,56.025mm) on Top Layer
-Pad U5-27(82.2mm,61.75mm) on Top Layer
-Pad U11-3(61.12mm,45.375mm) on Top Layer
 Pad R32-1(83.5mm,72.205mm) on Top Layer
 Pad U8-4(91.85mm,82.197mm) on Top Layer
-Pad U10-5(61.12mm,56.675mm) on Top Layer
-Pad U5-29(82.2mm,62.75mm) on Top Layer
-Pad U11-7(61.12mm,47.975mm) on Top Layer
-Pad U5-10(77.25mm,54.8mm) on Top Layer
-Pad SW4-1(65.2mm,36.5mm) on Top Layer
-Pad U8-1(91.85mm,80.298mm) on Top Layer
-Pad R29-1(86.5mm,72.205mm) on Top Layer
-Pad SW3-2(89.325mm,81.25mm) on Top Layer
-Pad R28-2(58.75mm,84.705mm) on Top Layer
-Pad C45-2(57.25mm,84.535mm) on Top Layer
-Pad TP11-TP(55.767mm,84.733mm) on Top Layer
 Pad SB2-3(52.5mm,88.75mm) on Top Layer
 Pad SB1-3(52.5mm,95.5mm) on Top Layer
 Pad D3-2(47.5mm,26.2mm) on Top Layer
 Pad C19-2(49.182mm,21.25mm) on Top Layer
 Pad C20-2(49.465mm,23.25mm) on Top Layer
-Pad U3-4(51.45mm,28.005mm) on Top Layer
-Pad U3-3(51.45mm,25.495mm) on Top Layer
-Pad U3-1(49.55mm,25.495mm) on Top Layer
 Pad R22-1(47.5mm,27.295mm) on Top Layer
 Pad C18-2(53.5mm,27.815mm) on Top Layer
 Pad R21-2(53.5mm,25.795mm) on Top Layer
 Pad R21-1(53.5mm,26.705mm) on Top Layer
 Pad R23-1(46mm,26.705mm) on Top Layer
 Pad C25-2(41.965mm,23.25mm) on Top Layer
-Pad U4-1(42.05mm,25.495mm) on Top Layer
 Pad C24-2(41.682mm,21.25mm) on Top Layer
 Pad C9-2(51.75mm,13.068mm) on Top Layer
 Pad C85-2(51.75mm,15.182mm) on Top Layer
@@ -384,185 +516,68 @@ Pad TP7-TP(49mm,14.75mm) on Top Layer
 Pad R16-2(43.5mm,10.545mm) on Top Layer
 Pad C11-2(48.25mm,13.068mm) on Top Layer
 Pad C12-2(45.25mm,15.215mm) on Top Layer
-Pad U2-3(42.485mm,14mm) on Top Layer
 Pad C10-2(45.75mm,13.068mm) on Top Layer
-Pad SW4-2(56.3mm,36.5mm) on Top Layer
 Pad R33-2(58.545mm,42.25mm) on Top Layer
 Pad TP12-TP(58.545mm,41mm) on Top Layer
-Pad U9-1(61.12mm,64.075mm) on Top Layer
-Pad U10-1(61.12mm,54.075mm) on Top Layer
-Pad U11-1(61.12mm,44.075mm) on Top Layer
 Pad D8-2(82mm,38.2mm) on Top Layer
 Pad Q8-3(82mm,40.745mm) on Top Layer
-Pad L1-1(34.75mm,12.425mm) on Top Layer
 Pad R15-1(32.75mm,23.705mm) on Top Layer
 Pad D2-2(32.75mm,25.05mm) on Top Layer
-Pad U2-5(41.015mm,14.5mm) on Top Layer
 Pad C8-1(39.25mm,14.435mm) on Top Layer
-Pad SW6-2(85.175mm,75.675mm) on Top Layer
-Pad SW6-1(89.325mm,75.675mm) on Top Layer
 Pad D7-1(77.3mm,72.25mm) on Top Layer
-Pad U21-5(48.405mm,89.25mm) on Top Layer
-Pad U21-4(45.595mm,89.25mm) on Top Layer
-Pad U20-5(48.405mm,94.25mm) on Top Layer
-Pad U20-4(45.595mm,94.25mm) on Top Layer
 Pad U8-2(93.15mm,80.298mm) on Top Layer
 Pad R30-2(85.25mm,72.205mm) on Top Layer
 Pad C79-2(81.25mm,76.815mm) on Top Layer
 Pad R74-2(81.25mm,75.705mm) on Top Layer
 Pad C83-2(50.25mm,90.315mm) on Top Layer
-Pad U11-18(55.38mm,45.375mm) on Top Layer
-Pad U11-17(55.38mm,46.025mm) on Top Layer
-Pad U11-16(55.38mm,46.675mm) on Top Layer
-Pad U11-15(55.38mm,47.325mm) on Top Layer
-Pad U11-14(55.38mm,47.975mm) on Top Layer
-Pad U11-13(55.38mm,48.625mm) on Top Layer
-Pad U11-12(55.38mm,49.275mm) on Top Layer
-Pad U11-11(55.38mm,49.925mm) on Top Layer
-Pad U11-19(55.38mm,44.725mm) on Top Layer
 Pad R53-2(52.955mm,47mm) on Top Layer
 Pad R54-2(50.705mm,49.25mm) on Top Layer
 Pad R55-2(50.705mm,47.75mm) on Top Layer
 Pad R56-2(52.955mm,50mm) on Top Layer
 Pad R48-2(50.705mm,44.75mm) on Top Layer
 Pad R50-2(52.955mm,45.5mm) on Top Layer
-Pad U10-19(55.38mm,54.725mm) on Top Layer
-Pad U9-19(55.38mm,64.725mm) on Top Layer
 Pad R34-1(56.545mm,42.25mm) on Top Layer
 Pad R9-1(55.455mm,41mm) on Top Layer
 Pad TP13-TP(56.675mm,41mm) on Top Layer
 Pad R57-2(52.955mm,48.5mm) on Top Layer
 Pad R52-2(50.705mm,46.25mm) on Top Layer
 Pad C39-2(84.855mm,63.75mm) on Top Layer
-Pad U5-30(82.2mm,63.25mm) on Top Layer
 Pad R32-2(83.5mm,71.295mm) on Top Layer
 Pad R31-2(82.25mm,71.295mm) on Top Layer
-Pad U5-37(78.25mm,66.2mm) on Top Layer
-Pad U5-38(77.75mm,66.2mm) on Top Layer
-Pad U21-7(48.405mm,90.25mm) on Top Layer
 Pad C81-2(50.25mm,95.315mm) on Top Layer
-Pad U20-7(48.405mm,95.25mm) on Top Layer
 Pad R14-1(61mm,27.705mm) on Top Layer
 Pad U1-1(59mm,26.15mm) on Top Layer
 Pad D4-2(40mm,26.2mm) on Top Layer
 Pad R23-2(46mm,25.795mm) on Top Layer
-Pad U4-3(43.95mm,25.495mm) on Top Layer
-Pad U4-4(43.95mm,28.005mm) on Top Layer
 Pad C23-2(46mm,27.815mm) on Top Layer
 Pad R24-1(40mm,27.295mm) on Top Layer
 Pad C8-2(39.25mm,13.565mm) on Top Layer
-Pad U2-6(41.015mm,14mm) on Top Layer
-Pad U2-1(42.485mm,13mm) on Top Layer
-Pad U2-2(42.485mm,13.5mm) on Top Layer
-Pad U2-7(41.015mm,13.5mm) on Top Layer
-Pad U2-8(41.015mm,13mm) on Top Layer
 Pad C17-1(39.75mm,11.435mm) on Top Layer
 Pad R17-1(41.705mm,17.5mm) on Top Layer
 Pad R20-2(41.705mm,16.25mm) on Top Layer
 Pad R19-2(42.25mm,11.455mm) on Top Layer
 Pad R16-1(43.5mm,11.455mm) on Top Layer
 Pad R18-2(41mm,11.455mm) on Top Layer
-Pad R10-2(61.468mm,5mm) on Top Layer
 Pad C3-2(72.785mm,26.5mm) on Top Layer
 Pad R2-1(72.455mm,25mm) on Top Layer
 Pad C2-2(79.682mm,27.75mm) on Top Layer
-Pad Q3-3(72.255mm,15.635mm) on Top Layer
-Pad Q3-2(72.255mm,14.365mm) on Top Layer
-Pad Q3-1(72.255mm,13.095mm) on Top Layer
-Pad Q1-1(72.255mm,19.095mm) on Top Layer
-Pad Q1-2(72.255mm,20.365mm) on Top Layer
-Pad Q1-3(72.255mm,21.635mm) on Top Layer
 Pad D1-1(78.785mm,24.25mm) on Top Layer
 Pad R13-1(61mm,24.795mm) on Top Layer
 Pad U1-2(58.5mm,26.15mm) on Top Layer
 Pad R8-2(59.25mm,17.295mm) on Top Layer
-Pad Q1-8(66.706mm,19.095mm) on Top Layer
-Pad Q1-7(66.706mm,20.365mm) on Top Layer
-Pad Q3-5(66.706mm,16.905mm) on Top Layer
-Pad Q1-5(66.706mm,22.905mm) on Top Layer
-Pad Q1-6(66.706mm,21.635mm) on Top Layer
-Pad Q3-8(66.706mm,13.095mm) on Top Layer
-Pad Q3-5(68.765mm,15mm) on Top Layer
 Pad C1-2(69.965mm,9.75mm) on Top Layer
-Pad Q3-6(66.706mm,15.635mm) on Top Layer
-Pad Q3-7(66.706mm,14.365mm) on Top Layer
-Pad Q1-5(68.765mm,21mm) on Top Layer
 Pad U1-8(58mm,21.85mm) on Top Layer
 Pad R3-1(75.25mm,6.205mm) on Top Layer
 Pad R1-1(71.545mm,8.25mm) on Top Layer
 Pad R2-2(71.545mm,25mm) on Top Layer
 Pad TP1-TP(71.535mm,11.25mm) on Top Layer
 Pad C1-1(71.535mm,9.75mm) on Top Layer
-Pad Q3-4(72.255mm,16.905mm) on Top Layer
-Pad Q1-4(72.255mm,22.905mm) on Top Layer
 Pad Q8-1(82.95mm,43.255mm) on Top Layer
 Pad D5-1(77.3mm,69.75mm) on Top Layer
 Pad D5-2(78.2mm,69.75mm) on Top Layer
 Pad D6-1(77.3mm,71mm) on Top Layer
 Pad D6-2(78.2mm,71mm) on Top Layer
 Pad D7-2(78.2mm,72.25mm) on Top Layer
-Pad U5-2(73.25mm,54.8mm) on Top Layer
-Pad U5-3(73.75mm,54.8mm) on Top Layer
-Pad U5-4(74.25mm,54.8mm) on Top Layer
-Pad U5-5(74.75mm,54.8mm) on Top Layer
-Pad U5-6(75.25mm,54.8mm) on Top Layer
-Pad U5-8(76.25mm,54.8mm) on Top Layer
-Pad U5-9(76.75mm,54.8mm) on Top Layer
-Pad U5-11(77.75mm,54.8mm) on Top Layer
-Pad U5-16(80.25mm,54.8mm) on Top Layer
-Pad U5-22(82.2mm,59.25mm) on Top Layer
-Pad U5-23(82.2mm,59.75mm) on Top Layer
-Pad U5-25(82.2mm,60.75mm) on Top Layer
-Pad U5-28(82.2mm,62.25mm) on Top Layer
-Pad U5-33(80.25mm,66.2mm) on Top Layer
-Pad U5-34(79.75mm,66.2mm) on Top Layer
-Pad U5-35(79.25mm,66.2mm) on Top Layer
-Pad U5-36(78.75mm,66.2mm) on Top Layer
-Pad U5-39(77.25mm,66.2mm) on Top Layer
-Pad U5-40(76.75mm,66.2mm) on Top Layer
-Pad U5-41(76.25mm,66.2mm) on Top Layer
-Pad U5-42(75.75mm,66.2mm) on Top Layer
-Pad U5-43(75.25mm,66.2mm) on Top Layer
-Pad U5-44(74.75mm,66.2mm) on Top Layer
-Pad U5-45(74.25mm,66.2mm) on Top Layer
-Pad U5-50(70.8mm,63.75mm) on Top Layer
-Pad U5-53(70.8mm,62.25mm) on Top Layer
-Pad U5-54(70.8mm,61.75mm) on Top Layer
-Pad U5-55(70.8mm,61.25mm) on Top Layer
-Pad U5-56(70.8mm,60.75mm) on Top Layer
-Pad U5-57(70.8mm,60.25mm) on Top Layer
-Pad U5-58(70.8mm,59.75mm) on Top Layer
-Pad U5-59(70.8mm,59.25mm) on Top Layer
-Pad U5-61(70.8mm,58.25mm) on Top Layer
-Pad U5-62(70.8mm,57.75mm) on Top Layer
-Pad U9-2(61.12mm,64.725mm) on Top Layer
-Pad U9-3(61.12mm,65.375mm) on Top Layer
-Pad U9-4(61.12mm,66.025mm) on Top Layer
-Pad U9-5(61.12mm,66.675mm) on Top Layer
-Pad U9-6(61.12mm,67.325mm) on Top Layer
-Pad U9-7(61.12mm,67.975mm) on Top Layer
-Pad U9-8(61.12mm,68.625mm) on Top Layer
-Pad U9-9(61.12mm,69.275mm) on Top Layer
-Pad U9-11(55.38mm,69.925mm) on Top Layer
-Pad U9-12(55.38mm,69.275mm) on Top Layer
-Pad U9-13(55.38mm,68.625mm) on Top Layer
-Pad U9-14(55.38mm,67.975mm) on Top Layer
-Pad U9-15(55.38mm,67.325mm) on Top Layer
-Pad U9-16(55.38mm,66.675mm) on Top Layer
-Pad U9-17(55.38mm,66.025mm) on Top Layer
-Pad U9-18(55.38mm,65.375mm) on Top Layer
-Pad U10-6(61.12mm,57.325mm) on Top Layer
-Pad U10-7(61.12mm,57.975mm) on Top Layer
-Pad U10-8(61.12mm,58.625mm) on Top Layer
-Pad U10-9(61.12mm,59.275mm) on Top Layer
-Pad U10-11(55.38mm,59.925mm) on Top Layer
-Pad U10-12(55.38mm,59.275mm) on Top Layer
-Pad U10-13(55.38mm,58.625mm) on Top Layer
-Pad U10-14(55.38mm,57.975mm) on Top Layer
-Pad U10-15(55.38mm,57.325mm) on Top Layer
-Pad U10-16(55.38mm,56.675mm) on Top Layer
-Pad U10-17(55.38mm,56.025mm) on Top Layer
-Pad U10-18(55.38mm,55.375mm) on Top Layer
 Pad U1-9(58.5mm,21.85mm) on Top Layer
 Pad U1-10(59mm,21.85mm) on Top Layer
 Pad U18-1(24.495mm,97.45mm) on Top Layer
@@ -598,19 +613,6 @@ Pad U16-5(20.745mm,56mm) on Top Layer
 Pad U16-4(20.745mm,55.05mm) on Top Layer
 Pad U16-3(18.255mm,55.05mm) on Top Layer
 Pad U16-1(18.255mm,56.95mm) on Top Layer
-Pad U20-8(48.405mm,95.75mm) on Top Layer
-Pad U20-6(48.405mm,94.75mm) on Top Layer
-Pad U20-1(45.595mm,95.75mm) on Top Layer
-Pad U21-8(48.405mm,90.75mm) on Top Layer
-Pad U21-6(48.405mm,89.75mm) on Top Layer
-Pad U21-1(45.595mm,90.75mm) on Top Layer
-Pad U17-14(90.25mm,59.6mm) on Top Layer
-Pad U17-11(92.1mm,59.25mm) on Top Layer
-Pad U17-10(92.1mm,58.75mm) on Top Layer
-Pad U17-9(92.1mm,58.25mm) on Top Layer
-Pad U17-3(89.4mm,58.25mm) on Top Layer
-Pad U17-2(89.4mm,58.75mm) on Top Layer
-Pad U17-1(89.4mm,59.25mm) on Top Layer
 Pad R41-1(52.045mm,60mm) on Top Layer
 Pad R43-1(49.795mm,64.75mm) on Top Layer
 Pad R45-1(52.045mm,65.5mm) on Top Layer
@@ -638,7 +640,6 @@ Pad R27-2(76.822mm,49.322mm) on Top Layer
 Pad R73-2(84.545mm,60.75mm) on Top Layer
 Pad C78-2(87.065mm,60.75mm) on Top Layer
 Pad C41-2(71.192mm,51.192mm) on Top Layer
-Pad Y1-3(72.353mm,50.23mm) on Top Layer
 Pad R78-1(83mm,51.545mm) on Top Layer
 Pad R78-2(83mm,52.455mm) on Top Layer
 Pad R79-2(82.955mm,45.25mm) on Top Layer
@@ -661,7 +662,6 @@ Pad R47-2(52.955mm,55.5mm) on Top Layer
 Pad R46-2(50.705mm,59.25mm) on Top Layer
 Pad R51-2(52.955mm,57mm) on Top Layer
 Pad R45-2(52.955mm,65.5mm) on Top Layer
-Pad Y1-1(75.147mm,49.77mm) on Top Layer
 Pad R27-1(76.178mm,48.678mm) on Top Layer
 Pad C40-2(75.308mm,47.808mm) on Top Layer
 Pad R64-2(50.25mm,89.205mm) on Top Layer
@@ -687,20 +687,29 @@ Pad R54-1(49.795mm,49.25mm) on Top Layer
 Pad R58-2(50.705mm,54.75mm) on Top Layer
 Pad R58-1(49.795mm,54.75mm) on Top Layer
 Pad R56-1(52.045mm,50mm) on Top Layer
+Pad J4-3(96.5mm,78.73mm) on Multi-Layer
+Pad J4-5(96.5mm,83.81mm) on Multi-Layer
+Pad J4-6(96.5mm,86.35mm) on Multi-Layer
+Pad J4-1(96.5mm,73.65mm) on Multi-Layer
+Pad J4-4(96.5mm,81.27mm) on Multi-Layer
 Pad J4-2(96.5mm,76.19mm) on Multi-Layer
-Pad U7-39_14(69.9mm,85.23mm) on Multi-Layer
+Pad J3-4(96.5mm,59.46mm) on Multi-Layer
+Pad J3-3(96.5mm,62mm) on Multi-Layer
+Pad J3-5(96.5mm,56.92mm) on Multi-Layer
+Pad J3-1(96.5mm,67.08mm) on Multi-Layer
 Pad J3-2(96.5mm,64.54mm) on Multi-Layer
-Pad U7-39_10(67.8mm,85.93mm) on Multi-Layer
-Pad U7-39_11(69.2mm,85.93mm) on Multi-Layer
-Pad U7-39_12(67.1mm,85.23mm) on Multi-Layer
-Pad U7-39_13(68.5mm,85.23mm) on Multi-Layer
-Pad U7-39_15(67.8mm,84.53mm) on Multi-Layer
-Pad U7-39_16(69.2mm,84.53mm) on Multi-Layer
-Pad U7-39_18(68.5mm,83.83mm) on Multi-Layer
-Pad U7-39_19(69.9mm,83.83mm) on Multi-Layer
-Pad U7-39_20(67.8mm,83.13mm) on Multi-Layer
-Pad U7-39_17(67.1mm,83.83mm) on Multi-Layer
 Pad U7-39_21(69.2mm,83.13mm) on Multi-Layer
+Pad U7-39_20(67.8mm,83.13mm) on Multi-Layer
+Pad U7-39_19(69.9mm,83.83mm) on Multi-Layer
+Pad U7-39_18(68.5mm,83.83mm) on Multi-Layer
+Pad U7-39_17(67.1mm,83.83mm) on Multi-Layer
+Pad U7-39_16(69.2mm,84.53mm) on Multi-Layer
+Pad U7-39_15(67.8mm,84.53mm) on Multi-Layer
+Pad U7-39_14(69.9mm,85.23mm) on Multi-Layer
+Pad U7-39_11(69.2mm,85.93mm) on Multi-Layer
+Pad U7-39_13(68.5mm,85.23mm) on Multi-Layer
+Pad U7-39_10(67.8mm,85.93mm) on Multi-Layer
+Pad U7-39_12(67.1mm,85.23mm) on Multi-Layer
 Pad J1-2(87mm,28.5mm) on Multi-Layer
 Pad J13-3(39.46mm,80.54mm) on Multi-Layer
 Pad J13-1(39.46mm,75.46mm) on Multi-Layer
@@ -728,6 +737,15 @@ Pad J19-2(9.46mm,30mm) on Multi-Layer
 Pad J19-3(9.46mm,32.54mm) on Multi-Layer
 Pad J19-1(9.46mm,27.46mm) on Multi-Layer
 Pad J18-1(24.46mm,27.46mm) on Multi-Layer
+Pad LS1-N(73mm,40.8mm) on Multi-Layer
+Pad LS1-P(73mm,33.2mm) on Multi-Layer
+Pad F1-1(91.735mm,19.7mm) on Multi-Layer
+Pad F1-1(91.735mm,16.3mm) on Multi-Layer
+Pad F1-2(78.265mm,16.3mm) on Multi-Layer
+Pad F1-2(78.265mm,19.7mm) on Multi-Layer
+Pad J1-1(87mm,33.5mm) on Multi-Layer
+Pad J1-4(97mm,25.5mm) on Multi-Layer
+Pad J1-3(97mm,36.5mm) on Multi-Layer
 Pad H1-1(5mm,95mm) on Multi-Layer
 Pad H1-1(6.527mm,93.473mm) on Multi-Layer
 Pad H1-1(5mm,92.841mm) on Multi-Layer
@@ -765,25 +783,7 @@ Pad J29-4(15mm,91.5mm) on Multi-Layer
 Pad J29-3(17mm,91.5mm) on Multi-Layer
 Pad J29-1(21mm,91.5mm) on Multi-Layer
 Pad J30-1(36.5mm,91.5mm) on Multi-Layer
-Pad J4-1(96.5mm,73.65mm) on Multi-Layer
-Pad J3-1(96.5mm,67.08mm) on Multi-Layer
-Pad J3-5(96.5mm,56.92mm) on Multi-Layer
-Pad J3-3(96.5mm,62mm) on Multi-Layer
-Pad J3-4(96.5mm,59.46mm) on Multi-Layer
-Pad J4-6(96.5mm,86.35mm) on Multi-Layer
-Pad LS1-P(73mm,33.2mm) on Multi-Layer
-Pad J4-5(96.5mm,83.81mm) on Multi-Layer
-Pad J4-4(96.5mm,81.27mm) on Multi-Layer
-Pad LS1-N(73mm,40.8mm) on Multi-Layer
-Pad J4-3(96.5mm,78.73mm) on Multi-Layer
-Pad F1-2(78.265mm,19.7mm) on Multi-Layer
-Pad F1-2(78.265mm,16.3mm) on Multi-Layer
 Pad J2-1(79.682mm,8mm) on Multi-Layer
-Pad J1-3(97mm,36.5mm) on Multi-Layer
-Pad J1-4(97mm,25.5mm) on Multi-Layer
-Pad J1-1(87mm,33.5mm) on Multi-Layer
-Pad F1-1(91.735mm,16.3mm) on Multi-Layer
-Pad F1-1(91.735mm,19.7mm) on Multi-Layer
 Pad J23-1(14.54mm,75.46mm) on Multi-Layer
 Pad J23-2(14.54mm,78mm) on Multi-Layer
 Pad J23-3(14.54mm,80.54mm) on Multi-Layer
@@ -841,378 +841,416 @@ Pad J28-3(14.54mm,56.54mm) on Multi-Layer
 
 Via teardrops failed : 0
 
-Via (65.25mm,66mm) from Top Layer to Bottom Layer
-Via (94mm,87.75mm) from Top Layer to Bottom Layer
-Via (90mm,87.75mm) from Top Layer to Bottom Layer
-Via (86mm,87.75mm) from Top Layer to Bottom Layer
-Via (82mm,87.75mm) from Top Layer to Bottom Layer
-Via (84.5mm,73.75mm) from Top Layer to Bottom Layer
-Via (86.25mm,75mm) from Top Layer to Bottom Layer
-Via (47.25mm,62.75mm) from Top Layer to Bottom Layer
-Via (45mm,60.75mm) from Top Layer to Bottom Layer
-Via (45mm,62.75mm) from Top Layer to Bottom Layer
-Via (47.25mm,60.75mm) from Top Layer to Bottom Layer
-Via (45.25mm,66.5mm) from Top Layer to Bottom Layer
-Via (18.75mm,31.25mm) from Top Layer to Bottom Layer
-Via (16.75mm,29.25mm) from Top Layer to Bottom Layer
-Via (33.5mm,55mm) from Top Layer to Bottom Layer
-Via (35.5mm,57mm) from Top Layer to Bottom Layer
-Via (37.25mm,73.25mm) from Top Layer to Bottom Layer
-Via (35.25mm,75.25mm) from Top Layer to Bottom Layer
-Via (33.25mm,77.25mm) from Top Layer to Bottom Layer
-Via (22.25mm,73.25mm) from Top Layer to Bottom Layer
-Via (20.25mm,75.25mm) from Top Layer to Bottom Layer
-Via (18.25mm,77.25mm) from Top Layer to Bottom Layer
-Via (16.25mm,79.25mm) from Top Layer to Bottom Layer
-Via (51mm,87.25mm) from Top Layer to Bottom Layer
-Via (53.25mm,84.25mm) from Top Layer to Bottom Layer
-Via (57.25mm,77.75mm) from Top Layer to Bottom Layer
-Via (55.25mm,79.75mm) from Top Layer to Bottom Layer
-Via (53.25mm,81.75mm) from Top Layer to Bottom Layer
-Via (49.25mm,93.75mm) from Top Layer to Bottom Layer
-Via (51.25mm,94.25mm) from Top Layer to Bottom Layer
-Via (38mm,96.5mm) from Top Layer to Bottom Layer
-Via (34mm,96.5mm) from Top Layer to Bottom Layer
-Via (96mm,52mm) from Top Layer to Bottom Layer
-Via (98mm,48mm) from Top Layer to Bottom Layer
+Via (94mm,40mm) from Top Layer to Bottom Layer
+Via (90mm,40mm) from Top Layer to Bottom Layer
+Via (88mm,44mm) from Top Layer to Bottom Layer
 Via (96mm,44mm) from Top Layer to Bottom Layer
 Via (98mm,40mm) from Top Layer to Bottom Layer
-Via (98mm,32mm) from Top Layer to Bottom Layer
+Via (60mm,84mm) from Top Layer to Bottom Layer
+Via (50mm,11.5mm) from Top Layer to Bottom Layer
+Via (53.5mm,32.25mm) from Top Layer to Bottom Layer
+Via (16mm,20mm) from Top Layer to Bottom Layer
+Via (6.5mm,21.5mm) from Top Layer to Bottom Layer
+Via (10mm,88mm) from Top Layer to Bottom Layer
+Via (32mm,44mm) from Top Layer to Bottom Layer
+Via (38mm,24mm) from Top Layer to Bottom Layer
+Via (4mm,76mm) from Top Layer to Bottom Layer
+Via (3.5mm,66.5mm) from Top Layer to Bottom Layer
+Via (35mm,45.5mm) from Top Layer to Bottom Layer
+Via (53mm,52.25mm) from Top Layer to Bottom Layer
+Via (3.5mm,69.5mm) from Top Layer to Bottom Layer
 Via (96mm,28mm) from Top Layer to Bottom Layer
-Via (98mm,24mm) from Top Layer to Bottom Layer
-Via (96mm,20mm) from Top Layer to Bottom Layer
-Via (98mm,16mm) from Top Layer to Bottom Layer
-Via (96mm,12mm) from Top Layer to Bottom Layer
-Via (98mm,8mm) from Top Layer to Bottom Layer
-Via (92mm,92mm) from Top Layer to Bottom Layer
-Via (94mm,80mm) from Top Layer to Bottom Layer
-Via (92mm,60mm) from Top Layer to Bottom Layer
-Via (94mm,40mm) from Top Layer to Bottom Layer
-Via (92mm,12mm) from Top Layer to Bottom Layer
-Via (90mm,96mm) from Top Layer to Bottom Layer
-Via (88mm,92mm) from Top Layer to Bottom Layer
-Via (88mm,84mm) from Top Layer to Bottom Layer
-Via (88mm,44mm) from Top Layer to Bottom Layer
-Via (90mm,40mm) from Top Layer to Bottom Layer
-Via (88mm,20mm) from Top Layer to Bottom Layer
-Via (88mm,12mm) from Top Layer to Bottom Layer
-Via (90mm,8mm) from Top Layer to Bottom Layer
-Via (86mm,96mm) from Top Layer to Bottom Layer
-Via (84mm,92mm) from Top Layer to Bottom Layer
-Via (84mm,84mm) from Top Layer to Bottom Layer
-Via (86mm,48mm) from Top Layer to Bottom Layer
-Via (84mm,44mm) from Top Layer to Bottom Layer
-Via (84mm,20mm) from Top Layer to Bottom Layer
+Via (51.25mm,96.185mm) from Top Layer to Bottom Layer
+Via (92.5mm,79mm) from Top Layer to Bottom Layer
+Via (30mm,24mm) from Top Layer to Bottom Layer
+Via (55.5mm,19mm) from Top Layer to Bottom Layer
 Via (86mm,16mm) from Top Layer to Bottom Layer
-Via (84mm,12mm) from Top Layer to Bottom Layer
-Via (84mm,4mm) from Top Layer to Bottom Layer
-Via (82mm,96mm) from Top Layer to Bottom Layer
+Via (57.25mm,94.25mm) from Top Layer to Bottom Layer
+Via (58mm,96mm) from Top Layer to Bottom Layer
+Via (57.25mm,19mm) from Top Layer to Bottom Layer
+Via (52.25mm,19mm) from Top Layer to Bottom Layer
+Via (30mm,20mm) from Top Layer to Bottom Layer
+Via (90mm,87.75mm) from Top Layer to Bottom Layer
+Via (88.925mm,66.825mm) from Top Layer to Bottom Layer
+Via (77.5mm,49.75mm) from Top Layer to Bottom Layer
+Via (46mm,29.5mm) from Top Layer to Bottom Layer
+Via (86.25mm,62.25mm) from Top Layer to Bottom Layer
+Via (92.75mm,62.25mm) from Top Layer to Bottom Layer
+Via (8mm,12mm) from Top Layer to Bottom Layer
+Via (50mm,9.5mm) from Top Layer to Bottom Layer
+Via (51.25mm,19mm) from Top Layer to Bottom Layer
+Via (22mm,16mm) from Top Layer to Bottom Layer
+Via (12mm,92mm) from Top Layer to Bottom Layer
+Via (70mm,32mm) from Top Layer to Bottom Layer
+Via (4mm,12mm) from Top Layer to Bottom Layer
+Via (7.75mm,38.75mm) from Top Layer to Bottom Layer
 Via (80mm,84mm) from Top Layer to Bottom Layer
-Via (82mm,80mm) from Top Layer to Bottom Layer
-Via (82mm,48mm) from Top Layer to Bottom Layer
-Via (82mm,32mm) from Top Layer to Bottom Layer
-Via (82mm,16mm) from Top Layer to Bottom Layer
-Via (80mm,4mm) from Top Layer to Bottom Layer
-Via (76mm,92mm) from Top Layer to Bottom Layer
+Via (20mm,84mm) from Top Layer to Bottom Layer
+Via (82.25mm,77.75mm) from Top Layer to Bottom Layer
+Via (21.5mm,69.5mm) from Top Layer to Bottom Layer
+Via (26mm,88mm) from Top Layer to Bottom Layer
+Via (36.5mm,45.5mm) from Top Layer to Bottom Layer
+Via (85.25mm,23.5mm) from Top Layer to Bottom Layer
+Via (18.5mm,66.5mm) from Top Layer to Bottom Layer
+Via (5mm,45.5mm) from Top Layer to Bottom Layer
+Via (47.75mm,11.5mm) from Top Layer to Bottom Layer
+Via (33.5mm,42.5mm) from Top Layer to Bottom Layer
+Via (57.5mm,43.25mm) from Top Layer to Bottom Layer
+Via (4mm,52mm) from Top Layer to Bottom Layer
 Via (76mm,84mm) from Top Layer to Bottom Layer
 Via (76mm,76mm) from Top Layer to Bottom Layer
-Via (78mm,48mm) from Top Layer to Bottom Layer
-Via (78mm,40mm) from Top Layer to Bottom Layer
-Via (78mm,32mm) from Top Layer to Bottom Layer
-Via (78mm,8mm) from Top Layer to Bottom Layer
-Via (72mm,92mm) from Top Layer to Bottom Layer
-Via (74mm,88mm) from Top Layer to Bottom Layer
-Via (72mm,84mm) from Top Layer to Bottom Layer
-Via (72mm,76mm) from Top Layer to Bottom Layer
-Via (74mm,8mm) from Top Layer to Bottom Layer
-Via (68mm,92mm) from Top Layer to Bottom Layer
-Via (70mm,88mm) from Top Layer to Bottom Layer
-Via (70mm,32mm) from Top Layer to Bottom Layer
-Via (68mm,28mm) from Top Layer to Bottom Layer
-Via (64mm,92mm) from Top Layer to Bottom Layer
-Via (66mm,88mm) from Top Layer to Bottom Layer
-Via (64mm,84mm) from Top Layer to Bottom Layer
-Via (66mm,80mm) from Top Layer to Bottom Layer
-Via (66mm,40mm) from Top Layer to Bottom Layer
-Via (60mm,84mm) from Top Layer to Bottom Layer
-Via (60mm,52mm) from Top Layer to Bottom Layer
-Via (62mm,40mm) from Top Layer to Bottom Layer
-Via (60mm,20mm) from Top Layer to Bottom Layer
-Via (62mm,16mm) from Top Layer to Bottom Layer
-Via (60mm,12mm) from Top Layer to Bottom Layer
-Via (58mm,96mm) from Top Layer to Bottom Layer
-Via (58mm,72mm) from Top Layer to Bottom Layer
-Via (56mm,28mm) from Top Layer to Bottom Layer
-Via (52mm,76mm) from Top Layer to Bottom Layer
-Via (54mm,72mm) from Top Layer to Bottom Layer
-Via (54mm,24mm) from Top Layer to Bottom Layer
-Via (48mm,84mm) from Top Layer to Bottom Layer
-Via (50mm,80mm) from Top Layer to Bottom Layer
-Via (50mm,64mm) from Top Layer to Bottom Layer
-Via (50mm,40mm) from Top Layer to Bottom Layer
-Via (46mm,88mm) from Top Layer to Bottom Layer
-Via (46mm,24mm) from Top Layer to Bottom Layer
-Via (42mm,88mm) from Top Layer to Bottom Layer
-Via (38mm,88mm) from Top Layer to Bottom Layer
-Via (38mm,80mm) from Top Layer to Bottom Layer
-Via (38mm,56mm) from Top Layer to Bottom Layer
-Via (38mm,24mm) from Top Layer to Bottom Layer
-Via (38mm,16mm) from Top Layer to Bottom Layer
-Via (32mm,44mm) from Top Layer to Bottom Layer
-Via (30mm,64mm) from Top Layer to Bottom Layer
-Via (30mm,24mm) from Top Layer to Bottom Layer
-Via (30mm,16mm) from Top Layer to Bottom Layer
-Via (26mm,88mm) from Top Layer to Bottom Layer
-Via (24mm,68mm) from Top Layer to Bottom Layer
-Via (24mm,44mm) from Top Layer to Bottom Layer
-Via (24mm,20mm) from Top Layer to Bottom Layer
-Via (24mm,12mm) from Top Layer to Bottom Layer
-Via (22mm,88mm) from Top Layer to Bottom Layer
-Via (20mm,84mm) from Top Layer to Bottom Layer
-Via (22mm,64mm) from Top Layer to Bottom Layer
-Via (20mm,60mm) from Top Layer to Bottom Layer
-Via (22mm,56mm) from Top Layer to Bottom Layer
-Via (22mm,32mm) from Top Layer to Bottom Layer
-Via (22mm,24mm) from Top Layer to Bottom Layer
-Via (22mm,16mm) from Top Layer to Bottom Layer
-Via (20mm,12mm) from Top Layer to Bottom Layer
-Via (18mm,88mm) from Top Layer to Bottom Layer
-Via (16mm,84mm) from Top Layer to Bottom Layer
-Via (16mm,76mm) from Top Layer to Bottom Layer
-Via (18mm,72mm) from Top Layer to Bottom Layer
-Via (16mm,68mm) from Top Layer to Bottom Layer
-Via (18mm,64mm) from Top Layer to Bottom Layer
-Via (16mm,60mm) from Top Layer to Bottom Layer
-Via (18mm,48mm) from Top Layer to Bottom Layer
-Via (16mm,44mm) from Top Layer to Bottom Layer
-Via (16mm,36mm) from Top Layer to Bottom Layer
-Via (18mm,24mm) from Top Layer to Bottom Layer
-Via (16mm,20mm) from Top Layer to Bottom Layer
-Via (18mm,16mm) from Top Layer to Bottom Layer
-Via (16mm,12mm) from Top Layer to Bottom Layer
-Via (14mm,96mm) from Top Layer to Bottom Layer
-Via (12mm,92mm) from Top Layer to Bottom Layer
-Via (14mm,88mm) from Top Layer to Bottom Layer
-Via (10mm,96mm) from Top Layer to Bottom Layer
-Via (8mm,92mm) from Top Layer to Bottom Layer
-Via (10mm,88mm) from Top Layer to Bottom Layer
-Via (8mm,76mm) from Top Layer to Bottom Layer
-Via (8mm,68mm) from Top Layer to Bottom Layer
-Via (8mm,52mm) from Top Layer to Bottom Layer
-Via (8mm,44mm) from Top Layer to Bottom Layer
-Via (8mm,28mm) from Top Layer to Bottom Layer
-Via (8mm,20mm) from Top Layer to Bottom Layer
-Via (8mm,12mm) from Top Layer to Bottom Layer
-Via (6mm,88mm) from Top Layer to Bottom Layer
-Via (4mm,84mm) from Top Layer to Bottom Layer
-Via (6mm,80mm) from Top Layer to Bottom Layer
-Via (4mm,76mm) from Top Layer to Bottom Layer
-Via (6mm,72mm) from Top Layer to Bottom Layer
-Via (6mm,64mm) from Top Layer to Bottom Layer
-Via (4mm,60mm) from Top Layer to Bottom Layer
-Via (6mm,56mm) from Top Layer to Bottom Layer
-Via (4mm,52mm) from Top Layer to Bottom Layer
-Via (6mm,48mm) from Top Layer to Bottom Layer
-Via (6mm,40mm) from Top Layer to Bottom Layer
-Via (4mm,36mm) from Top Layer to Bottom Layer
-Via (6mm,32mm) from Top Layer to Bottom Layer
-Via (4mm,28mm) from Top Layer to Bottom Layer
-Via (6mm,24mm) from Top Layer to Bottom Layer
-Via (6mm,16mm) from Top Layer to Bottom Layer
-Via (4mm,12mm) from Top Layer to Bottom Layer
-Via (6.75mm,84.75mm) from Top Layer to Bottom Layer
-Via (92.5mm,79mm) from Top Layer to Bottom Layer
-Via (90.75mm,77.825mm) from Top Layer to Bottom Layer
-Via (83.75mm,81.25mm) from Top Layer to Bottom Layer
-Via (83.75mm,77.825mm) from Top Layer to Bottom Layer
-Via (82.25mm,77.75mm) from Top Layer to Bottom Layer
-Via (88.925mm,68.25mm) from Top Layer to Bottom Layer
-Via (88.925mm,66.825mm) from Top Layer to Bottom Layer
-Via (80mm,92.25mm) from Top Layer to Bottom Layer
-Via (77.5mm,92.25mm) from Top Layer to Bottom Layer
-Via (72.75mm,69.25mm) from Top Layer to Bottom Layer
-Via (87.25mm,65.25mm) from Top Layer to Bottom Layer
-Via (92.75mm,62.25mm) from Top Layer to Bottom Layer
-Via (89.5mm,60.5mm) from Top Layer to Bottom Layer
-Via (88.5mm,57.25mm) from Top Layer to Bottom Layer
-Via (86.25mm,65.25mm) from Top Layer to Bottom Layer
-Via (86.25mm,62.25mm) from Top Layer to Bottom Layer
-Via (57.25mm,94.25mm) from Top Layer to Bottom Layer
-Via (58.75mm,92.75mm) from Top Layer to Bottom Layer
-Via (56.25mm,94.25mm) from Top Layer to Bottom Layer
-Via (59mm,86.75mm) from Top Layer to Bottom Layer
-Via (59mm,86mm) from Top Layer to Bottom Layer
-Via (56.027mm,86.772mm) from Top Layer to Bottom Layer
-Via (56mm,86mm) from Top Layer to Bottom Layer
-Via (67.5mm,67.5mm) from Top Layer to Bottom Layer
-Via (64.285mm,76.75mm) from Top Layer to Bottom Layer
-Via (58.5mm,71mm) from Top Layer to Bottom Layer
-Via (57.25mm,82mm) from Top Layer to Bottom Layer
-Via (66.75mm,67.5mm) from Top Layer to Bottom Layer
-Via (66mm,58.5mm) from Top Layer to Bottom Layer
-Via (60mm,61mm) from Top Layer to Bottom Layer
-Via (94.5mm,56.75mm) from Top Layer to Bottom Layer
-Via (91.25mm,55mm) from Top Layer to Bottom Layer
-Via (94mm,52.5mm) from Top Layer to Bottom Layer
-Via (85.25mm,55.5mm) from Top Layer to Bottom Layer
-Via (84.5mm,50.75mm) from Top Layer to Bottom Layer
-Via (76mm,53.25mm) from Top Layer to Bottom Layer
-Via (76mm,52.25mm) from Top Layer to Bottom Layer
-Via (77.5mm,49.75mm) from Top Layer to Bottom Layer
-Via (76.75mm,50.5mm) from Top Layer to Bottom Layer
-Via (76mm,51.25mm) from Top Layer to Bottom Layer
-Via (83.75mm,28.5mm) from Top Layer to Bottom Layer
-Via (83.75mm,27mm) from Top Layer to Bottom Layer
-Via (87mm,9.25mm) from Top Layer to Bottom Layer
-Via (85.25mm,23.5mm) from Top Layer to Bottom Layer
-Via (87mm,3.75mm) from Top Layer to Bottom Layer
-Via (85.25mm,25mm) from Top Layer to Bottom Layer
-Via (77.5mm,48.75mm) from Top Layer to Bottom Layer
-Via (76.75mm,48mm) from Top Layer to Bottom Layer
-Via (76mm,47.25mm) from Top Layer to Bottom Layer
-Via (81.25mm,45.25mm) from Top Layer to Bottom Layer
-Via (81.05mm,42mm) from Top Layer to Bottom Layer
-Via (75.25mm,46.5mm) from Top Layer to Bottom Layer
-Via (75.25mm,1.5mm) from Top Layer to Bottom Layer
-Via (74mm,53.25mm) from Top Layer to Bottom Layer
-Via (73.25mm,52.5mm) from Top Layer to Bottom Layer
-Via (72.25mm,52.5mm) from Top Layer to Bottom Layer
-Via (74.25mm,46.5mm) from Top Layer to Bottom Layer
-Via (73.5mm,47.25mm) from Top Layer to Bottom Layer
-Via (72mm,48.75mm) from Top Layer to Bottom Layer
-Via (72.75mm,48mm) from Top Layer to Bottom Layer
-Via (69.25mm,56.5mm) from Top Layer to Bottom Layer
-Via (71.25mm,52.5mm) from Top Layer to Bottom Layer
-Via (70.5mm,51.75mm) from Top Layer to Bottom Layer
-Via (69.75mm,51mm) from Top Layer to Bottom Layer
-Via (71.25mm,49.5mm) from Top Layer to Bottom Layer
-Via (70.5mm,50.25mm) from Top Layer to Bottom Layer
-Via (60mm,51mm) from Top Layer to Bottom Layer
-Via (70mm,26.5mm) from Top Layer to Bottom Layer
-Via (57.5mm,43.25mm) from Top Layer to Bottom Layer
-Via (60mm,26.75mm) from Top Layer to Bottom Layer
-Via (73.45mm,2.5mm) from Top Layer to Bottom Layer
-Via (60mm,25.75mm) from Top Layer to Bottom Layer
-Via (55.5mm,43.25mm) from Top Layer to Bottom Layer
-Via (53.5mm,32.25mm) from Top Layer to Bottom Layer
-Via (53.5mm,29.5mm) from Top Layer to Bottom Layer
-Via (55.5mm,19mm) from Top Layer to Bottom Layer
-Via (57.25mm,19mm) from Top Layer to Bottom Layer
-Via (54.5mm,19mm) from Top Layer to Bottom Layer
-Via (51.25mm,96.185mm) from Top Layer to Bottom Layer
-Via (51.25mm,91.185mm) from Top Layer to Bottom Layer
-Via (43mm,95.75mm) from Top Layer to Bottom Layer
-Via (43mm,90.75mm) from Top Layer to Bottom Layer
-Via (37.75mm,86.75mm) from Top Layer to Bottom Layer
-Via (28.25mm,90.5mm) from Top Layer to Bottom Layer
-Via (36.75mm,84.75mm) from Top Layer to Bottom Layer
-Via (34.5mm,80mm) from Top Layer to Bottom Layer
-Via (36.5mm,69.5mm) from Top Layer to Bottom Layer
-Via (53mm,62.25mm) from Top Layer to Bottom Layer
-Via (37.75mm,62.75mm) from Top Layer to Bottom Layer
-Via (36.5mm,66.5mm) from Top Layer to Bottom Layer
-Via (36.75mm,60.75mm) from Top Layer to Bottom Layer
-Via (53mm,52.25mm) from Top Layer to Bottom Layer
-Via (53mm,42.25mm) from Top Layer to Bottom Layer
-Via (36.5mm,45.5mm) from Top Layer to Bottom Layer
-Via (36.5mm,42.5mm) from Top Layer to Bottom Layer
-Via (35mm,69.5mm) from Top Layer to Bottom Layer
-Via (35mm,66.5mm) from Top Layer to Bottom Layer
-Via (33.5mm,66.5mm) from Top Layer to Bottom Layer
-Via (33.5mm,69.5mm) from Top Layer to Bottom Layer
-Via (35mm,45.5mm) from Top Layer to Bottom Layer
-Via (34.5mm,52mm) from Top Layer to Bottom Layer
-Via (33.5mm,42.5mm) from Top Layer to Bottom Layer
+Via (45.25mm,66.5mm) from Top Layer to Bottom Layer
 Via (35mm,42.5mm) from Top Layer to Bottom Layer
+Via (6mm,48mm) from Top Layer to Bottom Layer
+Via (66mm,40mm) from Top Layer to Bottom Layer
+Via (76mm,92mm) from Top Layer to Bottom Layer
+Via (35.5mm,57mm) from Top Layer to Bottom Layer
+Via (80mm,4mm) from Top Layer to Bottom Layer
 Via (33.5mm,45.5mm) from Top Layer to Bottom Layer
-Via (23.25mm,96.5mm) from Top Layer to Bottom Layer
-Via (22.75mm,86.75mm) from Top Layer to Bottom Layer
-Via (21.75mm,84.75mm) from Top Layer to Bottom Layer
-Via (22mm,80mm) from Top Layer to Bottom Layer
-Via (21.5mm,69.5mm) from Top Layer to Bottom Layer
-Via (22.75mm,62.75mm) from Top Layer to Bottom Layer
-Via (21.5mm,66.5mm) from Top Layer to Bottom Layer
-Via (20mm,69.5mm) from Top Layer to Bottom Layer
-Via (20mm,66.5mm) from Top Layer to Bottom Layer
-Via (18.5mm,66.5mm) from Top Layer to Bottom Layer
-Via (7.75mm,86.75mm) from Top Layer to Bottom Layer
-Via (5mm,69.5mm) from Top Layer to Bottom Layer
-Via (3.5mm,69.5mm) from Top Layer to Bottom Layer
-Via (6.5mm,69.5mm) from Top Layer to Bottom Layer
-Via (18.5mm,69.5mm) from Top Layer to Bottom Layer
-Via (6.5mm,66.5mm) from Top Layer to Bottom Layer
-Via (5mm,66.5mm) from Top Layer to Bottom Layer
-Via (3.5mm,66.5mm) from Top Layer to Bottom Layer
-Via (21.75mm,60.75mm) from Top Layer to Bottom Layer
-Via (21.5mm,45.5mm) from Top Layer to Bottom Layer
-Via (20mm,45.5mm) from Top Layer to Bottom Layer
-Via (19.5mm,55.5mm) from Top Layer to Bottom Layer
-Via (18.5mm,45.5mm) from Top Layer to Bottom Layer
-Via (21.5mm,42.5mm) from Top Layer to Bottom Layer
-Via (22.75mm,38.75mm) from Top Layer to Bottom Layer
-Via (18.5mm,42.5mm) from Top Layer to Bottom Layer
-Via (20mm,42.5mm) from Top Layer to Bottom Layer
-Via (7.75mm,62.75mm) from Top Layer to Bottom Layer
-Via (6.75mm,60.75mm) from Top Layer to Bottom Layer
-Via (3.5mm,45.5mm) from Top Layer to Bottom Layer
-Via (6.5mm,45.5mm) from Top Layer to Bottom Layer
-Via (5mm,45.5mm) from Top Layer to Bottom Layer
-Via (6.5mm,42.5mm) from Top Layer to Bottom Layer
-Via (7.75mm,38.75mm) from Top Layer to Bottom Layer
-Via (5mm,42.5mm) from Top Layer to Bottom Layer
-Via (3.5mm,42.5mm) from Top Layer to Bottom Layer
-Via (52.5mm,32.25mm) from Top Layer to Bottom Layer
-Via (53mm,31.5mm) from Top Layer to Bottom Layer
-Via (53mm,30mm) from Top Layer to Bottom Layer
-Via (52.25mm,23.25mm) from Top Layer to Bottom Layer
-Via (53mm,21.75mm) from Top Layer to Bottom Layer
-Via (46mm,32.25mm) from Top Layer to Bottom Layer
-Via (45.5mm,31.5mm) from Top Layer to Bottom Layer
-Via (45mm,32.25mm) from Top Layer to Bottom Layer
-Via (46.75mm,24.5mm) from Top Layer to Bottom Layer
-Via (46mm,29.5mm) from Top Layer to Bottom Layer
-Via (45.5mm,30mm) from Top Layer to Bottom Layer
-Via (45.5mm,21.75mm) from Top Layer to Bottom Layer
-Via (53mm,20.75mm) from Top Layer to Bottom Layer
-Via (52.25mm,19mm) from Top Layer to Bottom Layer
-Via (51.25mm,19mm) from Top Layer to Bottom Layer
-Via (52.25mm,11.5mm) from Top Layer to Bottom Layer
-Via (51.25mm,11.5mm) from Top Layer to Bottom Layer
-Via (50mm,11.5mm) from Top Layer to Bottom Layer
-Via (50mm,9.5mm) from Top Layer to Bottom Layer
-Via (50mm,10.5mm) from Top Layer to Bottom Layer
-Via (45.75mm,17.75mm) from Top Layer to Bottom Layer
-Via (47.75mm,11.5mm) from Top Layer to Bottom Layer
-Via (48.75mm,11.5mm) from Top Layer to Bottom Layer
+Via (53.25mm,81.75mm) from Top Layer to Bottom Layer
+Via (84mm,84mm) from Top Layer to Bottom Layer
+Via (34.5mm,80mm) from Top Layer to Bottom Layer
+Via (4mm,36mm) from Top Layer to Bottom Layer
 Via (46.25mm,11.5mm) from Top Layer to Bottom Layer
-Via (45.5mm,20.75mm) from Top Layer to Bottom Layer
-Via (45.25mm,11.5mm) from Top Layer to Bottom Layer
-Via (35mm,26.5mm) from Top Layer to Bottom Layer
-Via (44.75mm,23.25mm) from Top Layer to Bottom Layer
-Via (39.25mm,24.5mm) from Top Layer to Bottom Layer
-Via (21.75mm,36.75mm) from Top Layer to Bottom Layer
-Via (6.75mm,36.75mm) from Top Layer to Bottom Layer
-Via (34mm,26.5mm) from Top Layer to Bottom Layer
-Via (32.75mm,27mm) from Top Layer to Bottom Layer
-Via (19.5mm,28mm) from Top Layer to Bottom Layer
-Via (44.75mm,17.75mm) from Top Layer to Bottom Layer
-Via (38.75mm,21.5mm) from Top Layer to Bottom Layer
-Via (38.75mm,18.5mm) from Top Layer to Bottom Layer
-Via (39.25mm,16.25mm) from Top Layer to Bottom Layer
-Via (38.75mm,10.5mm) from Top Layer to Bottom Layer
-Via (18.5mm,21.5mm) from Top Layer to Bottom Layer
-Via (20mm,21.5mm) from Top Layer to Bottom Layer
-Via (6.5mm,21.5mm) from Top Layer to Bottom Layer
-Via (21.5mm,21.5mm) from Top Layer to Bottom Layer
-Via (30mm,20mm) from Top Layer to Bottom Layer
-Via (5mm,21.5mm) from Top Layer to Bottom Layer
-Via (3.5mm,21.5mm) from Top Layer to Bottom Layer
-Via (18.5mm,18.5mm) from Top Layer to Bottom Layer
-Via (21.5mm,18.5mm) from Top Layer to Bottom Layer
+Via (88.5mm,57.25mm) from Top Layer to Bottom Layer
+Via (33.25mm,77.25mm) from Top Layer to Bottom Layer
+Via (35.25mm,75.25mm) from Top Layer to Bottom Layer
+Via (21.5mm,42.5mm) from Top Layer to Bottom Layer
+Via (46mm,24mm) from Top Layer to Bottom Layer
+Via (22mm,80mm) from Top Layer to Bottom Layer
+Via (45.5mm,31.5mm) from Top Layer to Bottom Layer
+Via (87.25mm,65.25mm) from Top Layer to Bottom Layer
+Via (84.5mm,50.75mm) from Top Layer to Bottom Layer
+Via (6mm,64mm) from Top Layer to Bottom Layer
+Via (96mm,52mm) from Top Layer to Bottom Layer
 Via (20mm,18.5mm) from Top Layer to Bottom Layer
-Via (3.5mm,18.5mm) from Top Layer to Bottom Layer
+Via (42mm,88mm) from Top Layer to Bottom Layer
+Via (21.5mm,21.5mm) from Top Layer to Bottom Layer
+Via (14mm,96mm) from Top Layer to Bottom Layer
+Via (53.5mm,29.5mm) from Top Layer to Bottom Layer
+Via (5mm,69.5mm) from Top Layer to Bottom Layer
+Via (6mm,32mm) from Top Layer to Bottom Layer
+Via (16mm,76mm) from Top Layer to Bottom Layer
+Via (22mm,24mm) from Top Layer to Bottom Layer
+Via (22mm,64mm) from Top Layer to Bottom Layer
+Via (20mm,45.5mm) from Top Layer to Bottom Layer
+Via (18.5mm,45.5mm) from Top Layer to Bottom Layer
+Via (55.25mm,79.75mm) from Top Layer to Bottom Layer
+Via (45.75mm,17.75mm) from Top Layer to Bottom Layer
+Via (18mm,64mm) from Top Layer to Bottom Layer
+Via (36.75mm,84.75mm) from Top Layer to Bottom Layer
+Via (78mm,8mm) from Top Layer to Bottom Layer
+Via (28.25mm,90.5mm) from Top Layer to Bottom Layer
+Via (8mm,68mm) from Top Layer to Bottom Layer
+Via (70mm,26.5mm) from Top Layer to Bottom Layer
+Via (18.25mm,77.25mm) from Top Layer to Bottom Layer
+Via (58.5mm,71mm) from Top Layer to Bottom Layer
+Via (6mm,56mm) from Top Layer to Bottom Layer
+Via (73.5mm,47.25mm) from Top Layer to Bottom Layer
+Via (6mm,80mm) from Top Layer to Bottom Layer
+Via (72.75mm,69.25mm) from Top Layer to Bottom Layer
+Via (16.75mm,29.25mm) from Top Layer to Bottom Layer
+Via (8mm,20mm) from Top Layer to Bottom Layer
+Via (45mm,60.75mm) from Top Layer to Bottom Layer
+Via (74.25mm,46.5mm) from Top Layer to Bottom Layer
+Via (77.5mm,92.25mm) from Top Layer to Bottom Layer
+Via (92mm,12mm) from Top Layer to Bottom Layer
+Via (34mm,96.5mm) from Top Layer to Bottom Layer
+Via (72mm,84mm) from Top Layer to Bottom Layer
+Via (16mm,12mm) from Top Layer to Bottom Layer
+Via (58mm,72mm) from Top Layer to Bottom Layer
+Via (5mm,66.5mm) from Top Layer to Bottom Layer
+Via (22.75mm,38.75mm) from Top Layer to Bottom Layer
+Via (37.75mm,62.75mm) from Top Layer to Bottom Layer
+Via (78mm,40mm) from Top Layer to Bottom Layer
+Via (54mm,24mm) from Top Layer to Bottom Layer
+Via (59mm,86.75mm) from Top Layer to Bottom Layer
+Via (46.75mm,24.5mm) from Top Layer to Bottom Layer
+Via (32.75mm,27mm) from Top Layer to Bottom Layer
+Via (72mm,92mm) from Top Layer to Bottom Layer
+Via (73.25mm,52.5mm) from Top Layer to Bottom Layer
+Via (38mm,96.5mm) from Top Layer to Bottom Layer
+Via (83.75mm,77.825mm) from Top Layer to Bottom Layer
+Via (68mm,92mm) from Top Layer to Bottom Layer
+Via (18.75mm,31.25mm) from Top Layer to Bottom Layer
+Via (8mm,76mm) from Top Layer to Bottom Layer
+Via (33.5mm,69.5mm) from Top Layer to Bottom Layer
+Via (52.25mm,11.5mm) from Top Layer to Bottom Layer
+Via (18mm,48mm) from Top Layer to Bottom Layer
+Via (56.25mm,94.25mm) from Top Layer to Bottom Layer
+Via (50mm,80mm) from Top Layer to Bottom Layer
+Via (6.5mm,42.5mm) from Top Layer to Bottom Layer
+Via (94mm,87.75mm) from Top Layer to Bottom Layer
+Via (57.25mm,77.75mm) from Top Layer to Bottom Layer
+Via (22mm,32mm) from Top Layer to Bottom Layer
+Via (85.25mm,25mm) from Top Layer to Bottom Layer
+Via (84mm,20mm) from Top Layer to Bottom Layer
+Via (86mm,48mm) from Top Layer to Bottom Layer
+Via (21.75mm,60.75mm) from Top Layer to Bottom Layer
+Via (98mm,24mm) from Top Layer to Bottom Layer
+Via (56mm,28mm) from Top Layer to Bottom Layer
+Via (60mm,20mm) from Top Layer to Bottom Layer
+Via (86mm,87.75mm) from Top Layer to Bottom Layer
+Via (48mm,84mm) from Top Layer to Bottom Layer
+Via (6.5mm,69.5mm) from Top Layer to Bottom Layer
+Via (73.45mm,2.5mm) from Top Layer to Bottom Layer
+Via (35mm,69.5mm) from Top Layer to Bottom Layer
+Via (6.75mm,36.75mm) from Top Layer to Bottom Layer
+Via (18mm,16mm) from Top Layer to Bottom Layer
+Via (21.5mm,45.5mm) from Top Layer to Bottom Layer
+Via (69.75mm,51mm) from Top Layer to Bottom Layer
+Via (35mm,26.5mm) from Top Layer to Bottom Layer
+Via (38mm,56mm) from Top Layer to Bottom Layer
+Via (24mm,68mm) from Top Layer to Bottom Layer
+Via (87mm,3.75mm) from Top Layer to Bottom Layer
+Via (6mm,88mm) from Top Layer to Bottom Layer
+Via (98mm,32mm) from Top Layer to Bottom Layer
+Via (4mm,84mm) from Top Layer to Bottom Layer
+Via (70.5mm,51.75mm) from Top Layer to Bottom Layer
+Via (34mm,26.5mm) from Top Layer to Bottom Layer
+Via (68mm,28mm) from Top Layer to Bottom Layer
+Via (98mm,48mm) from Top Layer to Bottom Layer
+Via (76.75mm,50.5mm) from Top Layer to Bottom Layer
+Via (45.5mm,20.75mm) from Top Layer to Bottom Layer
+Via (45.5mm,21.75mm) from Top Layer to Bottom Layer
+Via (6mm,24mm) from Top Layer to Bottom Layer
+Via (62mm,40mm) from Top Layer to Bottom Layer
+Via (22.25mm,73.25mm) from Top Layer to Bottom Layer
+Via (60mm,12mm) from Top Layer to Bottom Layer
+Via (45mm,62.75mm) from Top Layer to Bottom Layer
+Via (92mm,92mm) from Top Layer to Bottom Layer
+Via (49.25mm,93.75mm) from Top Layer to Bottom Layer
+Via (53mm,20.75mm) from Top Layer to Bottom Layer
+Via (96mm,12mm) from Top Layer to Bottom Layer
+Via (18.5mm,42.5mm) from Top Layer to Bottom Layer
+Via (53mm,21.75mm) from Top Layer to Bottom Layer
+Via (21.75mm,84.75mm) from Top Layer to Bottom Layer
+Via (98mm,16mm) from Top Layer to Bottom Layer
+Via (46mm,88mm) from Top Layer to Bottom Layer
+Via (83.75mm,27mm) from Top Layer to Bottom Layer
+Via (59mm,86mm) from Top Layer to Bottom Layer
+Via (44.75mm,17.75mm) from Top Layer to Bottom Layer
+Via (6mm,72mm) from Top Layer to Bottom Layer
+Via (38mm,80mm) from Top Layer to Bottom Layer
+Via (83.75mm,81.25mm) from Top Layer to Bottom Layer
+Via (94mm,52.5mm) from Top Layer to Bottom Layer
+Via (74mm,88mm) from Top Layer to Bottom Layer
+Via (37.75mm,86.75mm) from Top Layer to Bottom Layer
+Via (54mm,72mm) from Top Layer to Bottom Layer
+Via (4mm,60mm) from Top Layer to Bottom Layer
+Via (3.5mm,21.5mm) from Top Layer to Bottom Layer
+Via (72mm,48.75mm) from Top Layer to Bottom Layer
+Via (20mm,66.5mm) from Top Layer to Bottom Layer
+Via (52.5mm,32.25mm) from Top Layer to Bottom Layer
+Via (89.5mm,60.5mm) from Top Layer to Bottom Layer
+Via (7.75mm,86.75mm) from Top Layer to Bottom Layer
+Via (82mm,80mm) from Top Layer to Bottom Layer
+Via (66mm,80mm) from Top Layer to Bottom Layer
+Via (52mm,76mm) from Top Layer to Bottom Layer
+Via (6.75mm,84.75mm) from Top Layer to Bottom Layer
+Via (50mm,64mm) from Top Layer to Bottom Layer
+Via (74mm,8mm) from Top Layer to Bottom Layer
+Via (76.75mm,48mm) from Top Layer to Bottom Layer
+Via (39.25mm,24.5mm) from Top Layer to Bottom Layer
+Via (20mm,21.5mm) from Top Layer to Bottom Layer
+Via (84mm,44mm) from Top Layer to Bottom Layer
+Via (82mm,87.75mm) from Top Layer to Bottom Layer
+Via (81.25mm,45.25mm) from Top Layer to Bottom Layer
+Via (22mm,88mm) from Top Layer to Bottom Layer
+Via (74mm,53.25mm) from Top Layer to Bottom Layer
+Via (45.5mm,30mm) from Top Layer to Bottom Layer
+Via (46mm,32.25mm) from Top Layer to Bottom Layer
+Via (16mm,84mm) from Top Layer to Bottom Layer
+Via (75.25mm,1.5mm) from Top Layer to Bottom Layer
+Via (24mm,20mm) from Top Layer to Bottom Layer
+Via (76mm,52.25mm) from Top Layer to Bottom Layer
+Via (18.5mm,69.5mm) from Top Layer to Bottom Layer
+Via (20mm,42.5mm) from Top Layer to Bottom Layer
+Via (38.75mm,10.5mm) from Top Layer to Bottom Layer
+Via (90.75mm,77.825mm) from Top Layer to Bottom Layer
+Via (70mm,88mm) from Top Layer to Bottom Layer
+Via (43mm,90.75mm) from Top Layer to Bottom Layer
+Via (64mm,84mm) from Top Layer to Bottom Layer
+Via (53mm,31.5mm) from Top Layer to Bottom Layer
+Via (51.25mm,94.25mm) from Top Layer to Bottom Layer
+Via (18mm,72mm) from Top Layer to Bottom Layer
+Via (54.5mm,19mm) from Top Layer to Bottom Layer
+Via (21.5mm,18.5mm) from Top Layer to Bottom Layer
+Via (80mm,92.25mm) from Top Layer to Bottom Layer
+Via (22.75mm,86.75mm) from Top Layer to Bottom Layer
+Via (36.75mm,60.75mm) from Top Layer to Bottom Layer
+Via (3.5mm,45.5mm) from Top Layer to Bottom Layer
+Via (7.75mm,62.75mm) from Top Layer to Bottom Layer
+Via (37.25mm,73.25mm) from Top Layer to Bottom Layer
+Via (98mm,8mm) from Top Layer to Bottom Layer
+Via (90mm,8mm) from Top Layer to Bottom Layer
+Via (16mm,44mm) from Top Layer to Bottom Layer
 Via (6.5mm,18.5mm) from Top Layer to Bottom Layer
+Via (75.25mm,46.5mm) from Top Layer to Bottom Layer
+Via (88.925mm,68.25mm) from Top Layer to Bottom Layer
+Via (92mm,60mm) from Top Layer to Bottom Layer
+Via (18mm,88mm) from Top Layer to Bottom Layer
+Via (78mm,48mm) from Top Layer to Bottom Layer
+Via (35mm,66.5mm) from Top Layer to Bottom Layer
+Via (60mm,25.75mm) from Top Layer to Bottom Layer
+Via (20mm,12mm) from Top Layer to Bottom Layer
+Via (86.25mm,65.25mm) from Top Layer to Bottom Layer
+Via (18.5mm,18.5mm) from Top Layer to Bottom Layer
+Via (84mm,4mm) from Top Layer to Bottom Layer
+Via (20.25mm,75.25mm) from Top Layer to Bottom Layer
+Via (14mm,88mm) from Top Layer to Bottom Layer
+Via (5mm,42.5mm) from Top Layer to Bottom Layer
+Via (60mm,51mm) from Top Layer to Bottom Layer
+Via (5mm,21.5mm) from Top Layer to Bottom Layer
+Via (84.5mm,73.75mm) from Top Layer to Bottom Layer
+Via (84mm,92mm) from Top Layer to Bottom Layer
+Via (64.285mm,76.75mm) from Top Layer to Bottom Layer
+Via (47.25mm,60.75mm) from Top Layer to Bottom Layer
+Via (33.5mm,66.5mm) from Top Layer to Bottom Layer
+Via (51.25mm,11.5mm) from Top Layer to Bottom Layer
+Via (85.25mm,55.5mm) from Top Layer to Bottom Layer
+Via (67.5mm,67.5mm) from Top Layer to Bottom Layer
+Via (83.75mm,28.5mm) from Top Layer to Bottom Layer
+Via (82mm,16mm) from Top Layer to Bottom Layer
+Via (81.05mm,42mm) from Top Layer to Bottom Layer
+Via (21.5mm,66.5mm) from Top Layer to Bottom Layer
+Via (30mm,64mm) from Top Layer to Bottom Layer
+Via (36.5mm,42.5mm) from Top Layer to Bottom Layer
+Via (58.75mm,92.75mm) from Top Layer to Bottom Layer
+Via (66mm,58.5mm) from Top Layer to Bottom Layer
+Via (90mm,96mm) from Top Layer to Bottom Layer
+Via (64mm,92mm) from Top Layer to Bottom Layer
+Via (6mm,40mm) from Top Layer to Bottom Layer
+Via (33.5mm,55mm) from Top Layer to Bottom Layer
+Via (19.5mm,28mm) from Top Layer to Bottom Layer
+Via (6mm,16mm) from Top Layer to Bottom Layer
+Via (96mm,20mm) from Top Layer to Bottom Layer
+Via (16mm,60mm) from Top Layer to Bottom Layer
+Via (88mm,12mm) from Top Layer to Bottom Layer
+Via (6.5mm,66.5mm) from Top Layer to Bottom Layer
 Via (5mm,18.5mm) from Top Layer to Bottom Layer
+Via (18.5mm,21.5mm) from Top Layer to Bottom Layer
+Via (8mm,52mm) from Top Layer to Bottom Layer
+Via (66mm,88mm) from Top Layer to Bottom Layer
+Via (86mm,96mm) from Top Layer to Bottom Layer
+Via (94mm,80mm) from Top Layer to Bottom Layer
+Via (82mm,96mm) from Top Layer to Bottom Layer
+Via (19.5mm,55.5mm) from Top Layer to Bottom Layer
+Via (51.25mm,91.185mm) from Top Layer to Bottom Layer
+Via (87mm,9.25mm) from Top Layer to Bottom Layer
+Via (50mm,40mm) from Top Layer to Bottom Layer
+Via (56mm,86mm) from Top Layer to Bottom Layer
+Via (60mm,26.75mm) from Top Layer to Bottom Layer
+Via (77.5mm,48.75mm) from Top Layer to Bottom Layer
+Via (34.5mm,52mm) from Top Layer to Bottom Layer
+Via (3.5mm,18.5mm) from Top Layer to Bottom Layer
+Via (82mm,32mm) from Top Layer to Bottom Layer
+Via (16.25mm,79.25mm) from Top Layer to Bottom Layer
+Via (56.027mm,86.772mm) from Top Layer to Bottom Layer
+Via (38mm,16mm) from Top Layer to Bottom Layer
+Via (36.5mm,69.5mm) from Top Layer to Bottom Layer
+Via (48.75mm,11.5mm) from Top Layer to Bottom Layer
+Via (57.25mm,82mm) from Top Layer to Bottom Layer
+Via (82mm,48mm) from Top Layer to Bottom Layer
+Via (47.25mm,62.75mm) from Top Layer to Bottom Layer
+Via (62mm,16mm) from Top Layer to Bottom Layer
+Via (4mm,28mm) from Top Layer to Bottom Layer
+Via (65.25mm,66mm) from Top Layer to Bottom Layer
+Via (76mm,51.25mm) from Top Layer to Bottom Layer
+Via (45.25mm,11.5mm) from Top Layer to Bottom Layer
+Via (91.25mm,55mm) from Top Layer to Bottom Layer
+Via (51mm,87.25mm) from Top Layer to Bottom Layer
+Via (72.75mm,48mm) from Top Layer to Bottom Layer
+Via (86.25mm,75mm) from Top Layer to Bottom Layer
+Via (53mm,30mm) from Top Layer to Bottom Layer
+Via (44.75mm,23.25mm) from Top Layer to Bottom Layer
+Via (8mm,44mm) from Top Layer to Bottom Layer
+Via (22.75mm,62.75mm) from Top Layer to Bottom Layer
+Via (24mm,44mm) from Top Layer to Bottom Layer
+Via (16mm,36mm) from Top Layer to Bottom Layer
+Via (39.25mm,16.25mm) from Top Layer to Bottom Layer
+Via (69.25mm,56.5mm) from Top Layer to Bottom Layer
+Via (6.5mm,45.5mm) from Top Layer to Bottom Layer
+Via (8mm,28mm) from Top Layer to Bottom Layer
+Via (10mm,96mm) from Top Layer to Bottom Layer
+Via (38.75mm,18.5mm) from Top Layer to Bottom Layer
+Via (70.5mm,50.25mm) from Top Layer to Bottom Layer
+Via (38.75mm,21.5mm) from Top Layer to Bottom Layer
+Via (18mm,24mm) from Top Layer to Bottom Layer
+Via (24mm,12mm) from Top Layer to Bottom Layer
+Via (60mm,61mm) from Top Layer to Bottom Layer
+Via (88mm,84mm) from Top Layer to Bottom Layer
+Via (76mm,47.25mm) from Top Layer to Bottom Layer
+Via (23.25mm,96.5mm) from Top Layer to Bottom Layer
+Via (22mm,56mm) from Top Layer to Bottom Layer
+Via (55.5mm,43.25mm) from Top Layer to Bottom Layer
+Via (53.25mm,84.25mm) from Top Layer to Bottom Layer
+Via (53mm,62.25mm) from Top Layer to Bottom Layer
+Via (88mm,20mm) from Top Layer to Bottom Layer
+Via (38mm,88mm) from Top Layer to Bottom Layer
+Via (20mm,69.5mm) from Top Layer to Bottom Layer
+Via (20mm,60mm) from Top Layer to Bottom Layer
+Via (30mm,16mm) from Top Layer to Bottom Layer
+Via (50mm,10.5mm) from Top Layer to Bottom Layer
+Via (84mm,12mm) from Top Layer to Bottom Layer
+Via (45mm,32.25mm) from Top Layer to Bottom Layer
+Via (78mm,32mm) from Top Layer to Bottom Layer
+Via (66.75mm,67.5mm) from Top Layer to Bottom Layer
+Via (8mm,92mm) from Top Layer to Bottom Layer
+Via (94.5mm,56.75mm) from Top Layer to Bottom Layer
+Via (3.5mm,42.5mm) from Top Layer to Bottom Layer
+Via (36.5mm,66.5mm) from Top Layer to Bottom Layer
+Via (60mm,52mm) from Top Layer to Bottom Layer
+Via (16mm,68mm) from Top Layer to Bottom Layer
+Via (52.25mm,23.25mm) from Top Layer to Bottom Layer
+Via (72.25mm,52.5mm) from Top Layer to Bottom Layer
+Via (21.75mm,36.75mm) from Top Layer to Bottom Layer
+Via (71.25mm,49.5mm) from Top Layer to Bottom Layer
+Via (72mm,76mm) from Top Layer to Bottom Layer
+Via (53mm,42.25mm) from Top Layer to Bottom Layer
+Via (43mm,95.75mm) from Top Layer to Bottom Layer
+Via (71.25mm,52.5mm) from Top Layer to Bottom Layer
+Via (76mm,53.25mm) from Top Layer to Bottom Layer
+Via (88mm,92mm) from Top Layer to Bottom Layer
+Via (6.75mm,60.75mm) from Top Layer to Bottom Layer
+Via (59.75mm,89.25mm) from Top Layer to Bottom Layer
+Via (43mm,94.75mm) from Top Layer to Bottom Layer
+Via (70.75mm,56mm) from Top Layer to Bottom Layer
+Via (92.1mm,73.65mm) from Top Layer to Bottom Layer
+Via (88mm,62.5mm) from Top Layer to Bottom Layer
+Via (84.75mm,67.25mm) from Top Layer to Bottom Layer
+Via (52.5mm,86.5mm) from Top Layer to Bottom Layer
+Via (94.5mm,57.75mm) from Top Layer to Bottom Layer
+Via (43mm,89.75mm) from Top Layer to Bottom Layer
+Via (71mm,67.5mm) from Top Layer to Bottom Layer
+Via (51.25mm,93.25mm) from Top Layer to Bottom Layer
+Via (48.75mm,36.25mm) from Top Layer to Bottom Layer
+Via (50.25mm,36.25mm) from Top Layer to Bottom Layer
+Via (92.1mm,67.08mm) from Top Layer to Bottom Layer
+Via (52.5mm,93.25mm) from Top Layer to Bottom Layer
+Via (86.25mm,60.75mm) from Top Layer to Bottom Layer
+Via (66.25mm,47.25mm) from Top Layer to Bottom Layer
+Via (60.5mm,42.25mm) from Top Layer to Bottom Layer
+Via (71mm,68.5mm) from Top Layer to Bottom Layer
+Via (66.75mm,64.75mm) from Top Layer to Bottom Layer
+Via (66.75mm,63.25mm) from Top Layer to Bottom Layer
+Via (71mm,69.5mm) from Top Layer to Bottom Layer
+Via (56.25mm,39.75mm) from Top Layer to Bottom Layer
+Via (47.25mm,36.25mm) from Top Layer to Bottom Layer
+Via (48.75mm,37.75mm) from Top Layer to Bottom Layer
+Via (81.25mm,72.25mm) from Top Layer to Bottom Layer
+Via (85.25mm,56.5mm) from Top Layer to Bottom Layer
+Via (69.75mm,55mm) from Top Layer to Bottom Layer
+Via (90mm,55mm) from Top Layer to Bottom Layer
+Via (57.5mm,90.25mm) from Top Layer to Bottom Layer
+Via (79.75mm,52.5mm) from Top Layer to Bottom Layer
+Via (56.5mm,90.25mm) from Top Layer to Bottom Layer
+Via (86.75mm,69.25mm) from Top Layer to Bottom Layer
+Via (58.5mm,90.25mm) from Top Layer to Bottom Layer
+Via (56.25mm,19mm) from Top Layer to Bottom Layer
+Via (51.25mm,88.295mm) from Top Layer to Bottom Layer
+Via (80.25mm,51mm) from Top Layer to Bottom Layer
+Via (58.75mm,83mm) from Top Layer to Bottom Layer
 Via (10.5mm,2mm) from Top Layer to Bottom Layer
 Via (13.5mm,2mm) from Top Layer to Bottom Layer
 Via (13.5mm,4mm) from Top Layer to Bottom Layer
@@ -1329,40 +1367,26 @@ Via (38.5mm,32mm) from Top Layer to Bottom Layer
 Via (38.5mm,30.75mm) from Top Layer to Bottom Layer
 Via (28.25mm,96.5mm) from Top Layer to Bottom Layer
 Via (52.5mm,91mm) from Top Layer to Bottom Layer
-Via (43mm,94.75mm) from Top Layer to Bottom Layer
-Via (51.25mm,88.295mm) from Top Layer to Bottom Layer
 Via (84.5mm,53.5mm) from Top Layer to Bottom Layer
 Via (63.75mm,55.25mm) from Top Layer to Bottom Layer
-Via (58.75mm,83mm) from Top Layer to Bottom Layer
 Via (80.5mm,61.5mm) from Top Layer to Bottom Layer
 Via (59.25mm,48mm) from Top Layer to Bottom Layer
-Via (80.25mm,51mm) from Top Layer to Bottom Layer
 Via (91mm,61.25mm) from Top Layer to Bottom Layer
 Via (73.5mm,64.5mm) from Top Layer to Bottom Layer
-Via (56.25mm,19mm) from Top Layer to Bottom Layer
 Via (63.75mm,53.75mm) from Top Layer to Bottom Layer
 Via (77mm,79.5mm) from Top Layer to Bottom Layer
 Via (61.5mm,51.5mm) from Top Layer to Bottom Layer
-Via (58.5mm,90.25mm) from Top Layer to Bottom Layer
 Via (77.5mm,56.5mm) from Top Layer to Bottom Layer
 Via (72.5mm,63.5mm) from Top Layer to Bottom Layer
 Via (63mm,45.75mm) from Top Layer to Bottom Layer
 Via (63mm,44.25mm) from Top Layer to Bottom Layer
-Via (86.75mm,69.25mm) from Top Layer to Bottom Layer
 Via (63.75mm,56.75mm) from Top Layer to Bottom Layer
-Via (56.5mm,90.25mm) from Top Layer to Bottom Layer
 Via (63mm,54.5mm) from Top Layer to Bottom Layer
 Via (59.25mm,45mm) from Top Layer to Bottom Layer
-Via (79.75mm,52.5mm) from Top Layer to Bottom Layer
-Via (57.5mm,90.25mm) from Top Layer to Bottom Layer
-Via (90mm,55mm) from Top Layer to Bottom Layer
-Via (69.75mm,55mm) from Top Layer to Bottom Layer
 Via (66mm,64mm) from Top Layer to Bottom Layer
-Via (85.25mm,56.5mm) from Top Layer to Bottom Layer
 Via (47.75mm,30.75mm) from Top Layer to Bottom Layer
 Via (66mm,62.5mm) from Top Layer to Bottom Layer
 Via (63mm,53mm) from Top Layer to Bottom Layer
-Via (81.25mm,72.25mm) from Top Layer to Bottom Layer
 Via (72.5mm,58.5mm) from Top Layer to Bottom Layer
 Via (66mm,65.5mm) from Top Layer to Bottom Layer
 Via (80.5mm,57.5mm) from Top Layer to Bottom Layer
@@ -1370,33 +1394,18 @@ Via (51.75mm,64mm) from Top Layer to Bottom Layer
 Via (75.75mm,78.25mm) from Top Layer to Bottom Layer
 Via (89.75mm,62mm) from Top Layer to Bottom Layer
 Via (77mm,77mm) from Top Layer to Bottom Layer
-Via (56.25mm,39.75mm) from Top Layer to Bottom Layer
 Via (79.5mm,60.5mm) from Top Layer to Bottom Layer
 Via (80.5mm,59.5mm) from Top Layer to Bottom Layer
 Via (75.75mm,83.25mm) from Top Layer to Bottom Layer
-Via (71mm,69.5mm) from Top Layer to Bottom Layer
 Via (63mm,56mm) from Top Layer to Bottom Layer
-Via (66.75mm,63.25mm) from Top Layer to Bottom Layer
 Via (62.25mm,52.25mm) from Top Layer to Bottom Layer
-Via (66.75mm,64.75mm) from Top Layer to Bottom Layer
 Via (77mm,52.75mm) from Top Layer to Bottom Layer
-Via (71mm,68.5mm) from Top Layer to Bottom Layer
-Via (60.5mm,42.25mm) from Top Layer to Bottom Layer
-Via (66.25mm,47.25mm) from Top Layer to Bottom Layer
 Via (51.75mm,44mm) from Top Layer to Bottom Layer
-Via (86.25mm,60.75mm) from Top Layer to Bottom Layer
 Via (63mm,47.25mm) from Top Layer to Bottom Layer
-Via (52.5mm,93.25mm) from Top Layer to Bottom Layer
 Via (77mm,82mm) from Top Layer to Bottom Layer
-Via (92.1mm,67.08mm) from Top Layer to Bottom Layer
 Via (66.5mm,43.5mm) from Top Layer to Bottom Layer
 Via (79.5mm,58.5mm) from Top Layer to Bottom Layer
-Via (51.25mm,93.25mm) from Top Layer to Bottom Layer
-Via (71mm,67.5mm) from Top Layer to Bottom Layer
-Via (43mm,89.75mm) from Top Layer to Bottom Layer
 Via (51.75mm,54mm) from Top Layer to Bottom Layer
-Via (94.5mm,57.75mm) from Top Layer to Bottom Layer
-Via (52.5mm,86.5mm) from Top Layer to Bottom Layer
 Via (82.25mm,73mm) from Top Layer to Bottom Layer
 Via (59.25mm,46.5mm) from Top Layer to Bottom Layer
 Via (78.5mm,59.5mm) from Top Layer to Bottom Layer
@@ -1404,18 +1413,9 @@ Via (83.75mm,58.5mm) from Top Layer to Bottom Layer
 Via (83.5mm,73mm) from Top Layer to Bottom Layer
 Via (75.75mm,80.75mm) from Top Layer to Bottom Layer
 Via (64.5mm,48.75mm) from Top Layer to Bottom Layer
-Via (84.75mm,67.25mm) from Top Layer to Bottom Layer
 Via (75.5mm,56.5mm) from Top Layer to Bottom Layer
-Via (59.75mm,89.25mm) from Top Layer to Bottom Layer
 Via (63.75mm,49.5mm) from Top Layer to Bottom Layer
 Via (61.5mm,30.75mm) from Top Layer to Bottom Layer
 Via (79.5mm,62.5mm) from Top Layer to Bottom Layer
 Via (78.5mm,57.5mm) from Top Layer to Bottom Layer
-Via (88mm,62.5mm) from Top Layer to Bottom Layer
-Via (92.1mm,73.65mm) from Top Layer to Bottom Layer
-Via (70.75mm,56mm) from Top Layer to Bottom Layer
-Via (50.25mm,36.25mm) from Top Layer to Bottom Layer
-Via (48.75mm,37.75mm) from Top Layer to Bottom Layer
-Via (48.75mm,36.25mm) from Top Layer to Bottom Layer
-Via (47.25mm,36.25mm) from Top Layer to Bottom Layer
 
