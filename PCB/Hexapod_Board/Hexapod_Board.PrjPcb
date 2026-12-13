@@ -352,15 +352,15 @@ UniqueId=51b0adbb-ddb1-41db-a495-75ff6a6b7e03
 Description=LITE
 AllowFabrication=0
 ParameterCount=0
-VariationCount=30
+VariationCount=31
 Variation1=Designator=C7|UniqueId=\ZOUVQMNX\BNXDPGYD|Kind=1|AlternatePart=
 Variation2=Designator=R9|UniqueId=\ZOUVQMNX\HIOHQQHH|Kind=1|AlternatePart=
 Variation3=Designator=R18|UniqueId=\IIXLCOWW\RGZYBTNY|Kind=1|AlternatePart=
-Variation4=Designator=C15|UniqueId=\IIXLCOWW\ONLWCAYF|Kind=1|AlternatePart=
-Variation5=Designator=R22|UniqueId=\IIXLCOWW\ROAFYQYX|Kind=1|AlternatePart=
-Variation6=Designator=D3|UniqueId=\IIXLCOWW\DHWTDJPD|Kind=1|AlternatePart=
-Variation7=Designator=R24|UniqueId=\IIXLCOWW\XIBVCQYH|Kind=1|AlternatePart=
-Variation8=Designator=D4|UniqueId=\IIXLCOWW\KAUADJFX|Kind=1|AlternatePart=
+Variation4=Designator=C15|UniqueId=\IIXLCOWW\ONLWCAYF|Kind=0|AlternatePart=
+Variation5=Designator=R22|UniqueId=\IIXLCOWW\ROAFYQYX|Kind=0|AlternatePart=
+Variation6=Designator=D3|UniqueId=\IIXLCOWW\DHWTDJPD|Kind=0|AlternatePart=
+Variation7=Designator=R24|UniqueId=\IIXLCOWW\XIBVCQYH|Kind=0|AlternatePart=
+Variation8=Designator=D4|UniqueId=\IIXLCOWW\KAUADJFX|Kind=0|AlternatePart=
 Variation9=Designator=C34|UniqueId=\JFMOCFMA\XPIKVJWU|Kind=1|AlternatePart=
 Variation10=Designator=R29|UniqueId=\MYYZVPLN\UMXLBEQJ|Kind=1|AlternatePart=
 Variation11=Designator=R30|UniqueId=\MYYZVPLN\BYCZYTRU|Kind=1|AlternatePart=
@@ -383,10 +383,143 @@ Variation27=Designator=R48|UniqueId=\ZUJHCCBR\ZJMOJTRZ|Kind=1|AlternatePart=
 Variation28=Designator=R50|UniqueId=\ZUJHCCBR\HDPNAWHH|Kind=1|AlternatePart=
 Variation29=Designator=R52|UniqueId=\ZUJHCCBR\FFWPIAMK|Kind=1|AlternatePart=
 Variation30=Designator=J26|UniqueId=\ZUJHCCBR\QKMJTLYE|Kind=1|AlternatePart=
+Variation31=Designator=D2|UniqueId=\IIXLCOWW\PYGTDBSE|Kind=1|AlternatePart=
 ParamVariationCount=0
 
 [GeneratedDocument1]
 DocumentPath=Project Outputs for Hexapod_Board\Design Rule Check - Hexapod_PCB.html
+DItemRevisionGUID=
+
+[GeneratedDocument2]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_Board.NET
+DItemRevisionGUID=
+
+[GeneratedDocument3]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB-Plated.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument4]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.1
+DItemRevisionGUID=
+
+[GeneratedDocument5]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.2
+DItemRevisionGUID=
+
+[GeneratedDocument6]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.3
+DItemRevisionGUID=
+
+[GeneratedDocument7]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.DRR
+DItemRevisionGUID=
+
+[GeneratedDocument8]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument9]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.G1
+DItemRevisionGUID=
+
+[GeneratedDocument10]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.G2
+DItemRevisionGUID=
+
+[GeneratedDocument11]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument12]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GBO
+DItemRevisionGUID=
+
+[GeneratedDocument13]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GBP
+DItemRevisionGUID=
+
+[GeneratedDocument14]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GBS
+DItemRevisionGUID=
+
+[GeneratedDocument15]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GD1
+DItemRevisionGUID=
+
+[GeneratedDocument16]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GG1
+DItemRevisionGUID=
+
+[GeneratedDocument17]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GKO
+DItemRevisionGUID=
+
+[GeneratedDocument18]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GM
+DItemRevisionGUID=
+
+[GeneratedDocument19]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GM1
+DItemRevisionGUID=
+
+[GeneratedDocument20]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GM2
+DItemRevisionGUID=
+
+[GeneratedDocument21]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GM3
+DItemRevisionGUID=
+
+[GeneratedDocument22]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GM13
+DItemRevisionGUID=
+
+[GeneratedDocument23]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GM15
+DItemRevisionGUID=
+
+[GeneratedDocument24]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GML
+DItemRevisionGUID=
+
+[GeneratedDocument25]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GPB
+DItemRevisionGUID=
+
+[GeneratedDocument26]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GPT
+DItemRevisionGUID=
+
+[GeneratedDocument27]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument28]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument29]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument30]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument31]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument32]
+DocumentPath=Project Outputs for Hexapod_Board\Hexapod_PCB.REP
+DItemRevisionGUID=
+
+[GeneratedDocument33]
+DocumentPath=MessageListReport.html
+DItemRevisionGUID=
+
+[GeneratedDocument34]
+DocumentPath=Project Outputs for Hexapod_Board\Pick Place for Hexapod_PCB(LITE).csv
 DItemRevisionGUID=
 
 [Configuration1]
@@ -401,7 +534,7 @@ ConfigurationType=Source
 
 [Generic_SmartPDF]
 AutoOpenFile=-1
-AutoOpenOutJob=-1
+AutoOpenOutJob=0
 
 [Generic_SmartPDFSettings]
 ProjectMode=-1
@@ -412,9 +545,9 @@ AddNetNetLabels=-1
 AddNetPorts=-1
 ShowComponentParameters=-1
 GlobalBookmarks=0
-ExportBOM=-1
-TemplateFilename=Board Stack Report.XLT
-TemplateStoreRelative=-1
+ExportBOM=0
+TemplateFilename=C:\Users\hieun\Documents\Electronics\Hexapod\PCB\Hexapod_Board\Board Stack Report.XLT
+TemplateStoreRelative=0
 PCB_PrintColor=0
 SCH_PrintColor=0
 PrintQuality=-3
@@ -443,53 +576,57 @@ Name=Netlist Outputs
 Description=
 TargetPrinter=OrCADPS_23.1
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
-OutputType1=CadnetixNetlist
-OutputName1=Cadnetix Netlist
+OutputType1=RacalNetlist
+OutputName1=Racal Netlist
 OutputDocumentPath1=
 OutputVariantName1=
 OutputDefault1=0
-OutputType2=CalayNetlist
-OutputName2=Calay Netlist
+OutputType2=RINFNetlist
+OutputName2=RINF Netlist
 OutputDocumentPath2=
 OutputVariantName2=
 OutputDefault2=0
-OutputType3=EDIF
-OutputName3=EDIF for PCB
+OutputType3=ProtelNetlist
+OutputName3=Protel
 OutputDocumentPath3=
 OutputVariantName3=
 OutputDefault3=0
-OutputType4=EESofNetlist
-OutputName4=EESof Netlist
+Configuration3_Name1=ForceUpdateSettings
+Configuration3_Item1=False
+Configuration3_Name2=OutputConfigurationParameter1
+Configuration3_Item2=NetlistVersion=0|Record=ProtelNetlistView|DocumentPath=[Project]
+OutputType4=PCADnltNetlist
+OutputName4=PCADnlt Netlist
 OutputDocumentPath4=
 OutputVariantName4=
 OutputDefault4=0
-OutputType5=IntergraphNetlist
-OutputName5=Intergraph Netlist
+OutputType5=Protel2Netlist
+OutputName5=Protel2 Netlist
 OutputDocumentPath5=
 OutputVariantName5=
 OutputDefault5=0
-OutputType6=MentorBoardStationNetlist
-OutputName6=Mentor BoardStation Netlist
+OutputType6=WireListNetlist
+OutputName6=WireList Netlist
 OutputDocumentPath6=
 OutputVariantName6=
 OutputDefault6=0
-OutputType7=MultiWire
-OutputName7=MultiWire
+OutputType7=XSpiceNetlist
+OutputName7=Mixed Sim Netlist
 OutputDocumentPath7=
 OutputVariantName7=
 OutputDefault7=0
-OutputType8=OrCadPCB2Netlist
-OutputName8=Orcad/PCB2 Netlist
+OutputType8=TelesisNetlist
+OutputName8=Telesis Netlist
 OutputDocumentPath8=
 OutputVariantName8=
 OutputDefault8=0
-OutputType9=PADSNetlist
-OutputName9=PADS ASCII Netlist
+OutputType9=SciCardsNetlist
+OutputName9=SciCards Netlist
 OutputDocumentPath9=
 OutputVariantName9=
 OutputDefault9=0
-OutputType10=Pcad
-OutputName10=Pcad for PCB
+OutputType10=TangoNetlist
+OutputName10=Tango Netlist
 OutputDocumentPath10=
 OutputVariantName10=
 OutputDefault10=0
@@ -498,57 +635,53 @@ OutputName11=PCAD Netlist
 OutputDocumentPath11=
 OutputVariantName11=
 OutputDefault11=0
-OutputType12=PCADnltNetlist
-OutputName12=PCADnlt Netlist
+OutputType12=EESofNetlist
+OutputName12=EESof Netlist
 OutputDocumentPath12=
 OutputVariantName12=
 OutputDefault12=0
-OutputType13=Protel2Netlist
-OutputName13=Protel2 Netlist
+OutputType13=IntergraphNetlist
+OutputName13=Intergraph Netlist
 OutputDocumentPath13=
 OutputVariantName13=
 OutputDefault13=0
-OutputType14=ProtelNetlist
-OutputName14=Protel
+OutputType14=EDIF
+OutputName14=EDIF for PCB
 OutputDocumentPath14=
 OutputVariantName14=
 OutputDefault14=0
-Configuration14_Name1=ForceUpdateSettings
-Configuration14_Item1=False
-Configuration14_Name2=OutputConfigurationParameter1
-Configuration14_Item2=NetlistVersion=0|Record=ProtelNetlistView|DocumentPath=[Project]
-OutputType15=RacalNetlist
-OutputName15=Racal Netlist
+OutputType15=CadnetixNetlist
+OutputName15=Cadnetix Netlist
 OutputDocumentPath15=
 OutputVariantName15=
 OutputDefault15=0
-OutputType16=RINFNetlist
-OutputName16=RINF Netlist
+OutputType16=CalayNetlist
+OutputName16=Calay Netlist
 OutputDocumentPath16=
 OutputVariantName16=
 OutputDefault16=0
-OutputType17=SciCardsNetlist
-OutputName17=SciCards Netlist
+OutputType17=PADSNetlist
+OutputName17=PADS ASCII Netlist
 OutputDocumentPath17=
 OutputVariantName17=
 OutputDefault17=0
-OutputType18=TangoNetlist
-OutputName18=Tango Netlist
+OutputType18=Pcad
+OutputName18=Pcad for PCB
 OutputDocumentPath18=
 OutputVariantName18=
 OutputDefault18=0
-OutputType19=TelesisNetlist
-OutputName19=Telesis Netlist
+OutputType19=OrCadPCB2Netlist
+OutputName19=Orcad/PCB2 Netlist
 OutputDocumentPath19=
 OutputVariantName19=
 OutputDefault19=0
-OutputType20=WireListNetlist
-OutputName20=WireList Netlist
+OutputType20=MentorBoardStationNetlist
+OutputName20=Mentor BoardStation Netlist
 OutputDocumentPath20=
 OutputVariantName20=
 OutputDefault20=0
-OutputType21=XSpiceNetlist
-OutputName21=Mixed Sim Netlist
+OutputType21=MultiWire
+OutputName21=MultiWire
 OutputDocumentPath21=
 OutputVariantName21=
 OutputDefault21=0
@@ -669,7 +802,7 @@ OutputDefault2=0
 Configuration2_Name1=ForceUpdateSettings
 Configuration2_Item1=False
 Configuration2_Name2=OutputConfigurationParameter1
-Configuration2_Item2=Record=PickPlaceView|Units=Imperial|GenerateCSVFormat=True|GenerateTextFormat=False|ShowUnits=False|Separator=.|ExcludeFilterParam=False|IncludeVariations=False|IncludeStandardNoBOM=True|Filter= |FilterActive=False|YFlip=False|DifferentFootprints=False|Column#1=Name:Designator,Fixed:True,Metric:False,Visible:True,Sort:None,Position:0|Column#2=Name:Comment,Fixed:True,Metric:False,Visible:True,Sort:None,Position:1|Column#3=Name:Layer,Fixed:True,Metric:False,Visible:True,Sort:None,Position:2|Column#4=Name:Footprint,Fixed:True,Metric:False,Visible:True,Sort:None,Position:3|Column#5=Name:Footprint Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:4|Column#6=Name:Center-X,Fixed:True,Metric:True,Visible:True,Sort:None,Position:5|Column#7=Name:Center-Y,Fixed:True,Metric:True,Visible:True,Sort:None,Position:6|Column#8=Name:Rotation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:7|Column#9=Name:Description,Fixed:True,Metric:False,Visible:True,Sort:None,Position:8|Column#10=Name:ComponentKind,Fixed:True,Metric:False,Visible:False,Sort:None,Position:9|Column#11=Name:Height,Fixed:True,Metric:True,Visible:False,Sort:None,Position:10|Column#12=Name:Ref-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:11|Column#13=Name:Ref-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:12|Column#14=Name:Pad-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:13|Column#15=Name:Pad-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:14|Column#16=Name:Variation,Fixed:True,Metric:False,Visible:False,Sort:None,Position:15|Column#17=Name:Vgs(th),Fixed:False,Metric:False,Visible:False,Sort:None,Position:59,Type:0|Column#18=Name:LCSC Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:35,Type:0|Column#19=Name:Response Time,Fixed:False,Metric:False,Visible:False,Sort:None,Position:47,Type:0|Column#20=Name:Vbr,Fixed:False,Metric:False,Visible:False,Sort:None,Position:54,Type:0|Column#21=Name:If (Avg),Fixed:False,Metric:False,Visible:False,Sort:None,Position:30,Type:0|Column#22=Name:MPN,Fixed:False,Metric:False,Visible:False,Sort:None,Position:39,Type:0|Column#23=Name:Rated Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:45,Type:0|Column#24=Name:Fuse Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:27,Type:0|Column#25=Name:Power Rating,Fixed:False,Metric:False,Visible:False,Sort:None,Position:43,Type:0|Column#26=Name:DigiKey Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:22,Type:0|Column#27=Name:Frequency Tolerance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:26,Type:0|Column#28=Name:SPL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:49,Type:0|Column#29=Name:Pd (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:41,Type:0|Column#30=Name:Vf (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:57,Type:0|Column#31=Name:Rds(on) (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:46,Type:0|Column#32=Name:If (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:31,Type:0|Column#33=Name:MF,Fixed:False,Metric:False,Visible:False,Sort:None,Position:37,Type:0|Column#34=Name:Idc (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:29,Type:0|Column#35=Name:Irms,Fixed:False,Metric:False,Visible:False,Sort:None,Position:33,Type:0|Column#36=Name:Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:52,Type:0|Column#37=Name:Capacitor Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:17,Type:0|Column#38=Name:Ipp (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:32,Type:0|Column#39=Name:DCR (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:21,Type:0|Column#40=Name:MP,Fixed:False,Metric:False,Visible:False,Sort:None,Position:38,Type:0|Column#41=Name:Frequency,Fixed:False,Metric:False,Visible:False,Sort:None,Position:25,Type:0|Column#42=Name:Current Rating,Fixed:False,Metric:False,Visible:False,Sort:None,Position:20,Type:0|Column#43=Name:Vrwm,Fixed:False,Metric:False,Visible:False,Sort:None,Position:61,Type:0|Column#44=Name:Breaking Capacity,Fixed:False,Metric:False,Visible:False,Sort:None,Position:16,Type:0|Column#45=Name:Vds (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:56,Type:0|Column#46=Name:Vr (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:60,Type:0|Column#47=Name:Load Capacitance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:36,Type:0|Column#48=Name:Channel Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:18,Type:0|Column#49=Name:Temperature Coefficient,Fixed:False,Metric:False,Visible:False,Sort:None,Position:50,Type:0|Column#50=Name:Rated Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:44,Type:0|Column#51=Name:Package,Fixed:False,Metric:False,Visible:False,Sort:None,Position:40,Type:0|Column#52=Name:Value,Fixed:False,Metric:False,Visible:False,Sort:None,Position:53,Type:0|Column#53=Name:Color,Fixed:False,Metric:False,Visible:False,Sort:None,Position:19,Type:0|Column#54=Name:Vf (Typ),Fixed:False,Metric:False,Visible:False,Sort:None,Position:58,Type:0|Column#55=Name:Polarity,Fixed:False,Metric:False,Visible:False,Sort:None,Position:42,Type:0|Column#56=Name:Isat,Fixed:False,Metric:False,Visible:False,Sort:None,Position:34,Type:0|Column#57=Name:ESR,Fixed:False,Metric:False,Visible:False,Sort:None,Position:24,Type:0|Column#58=Name:Vc (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:55,Type:0|Column#59=Name:Direction Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:23,Type:0|Column#60=Name:Id (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:28,Type:0|Column#61=Name:Tolerance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:51,Type:0|Column#62=Name:Ripple Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:48,Type:0|DocumentPath=C:\Users\hieun\Documents\Electronics\Hexapod\PCB\Hexapod_Board\Hexapod_PCB.PcbDoc
+Configuration2_Item2=Record=PickPlaceView|Units=Metric|GenerateCSVFormat=True|GenerateTextFormat=False|ShowUnits=False|Separator=.|ExcludeFilterParam=False|IncludeVariations=False|IncludeStandardNoBOM=False|Filter= |FilterActive=False|YFlip=False|DifferentFootprints=False|Column#1=Name:Designator,Fixed:True,Metric:False,Visible:True,Sort:None,Position:0|Column#2=Name:Comment,Fixed:True,Metric:False,Visible:True,Sort:None,Position:1|Column#3=Name:Layer,Fixed:True,Metric:False,Visible:True,Sort:None,Position:2|Column#4=Name:Footprint,Fixed:True,Metric:False,Visible:True,Sort:None,Position:3|Column#5=Name:Footprint Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:4|Column#6=Name:Center-X,Fixed:True,Metric:True,Visible:True,Sort:None,Position:5|Column#7=Name:Center-Y,Fixed:True,Metric:True,Visible:True,Sort:None,Position:6|Column#8=Name:Rotation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:7|Column#9=Name:Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:8|Column#10=Name:ComponentKind,Fixed:True,Metric:False,Visible:False,Sort:None,Position:9|Column#11=Name:Height,Fixed:True,Metric:True,Visible:False,Sort:None,Position:10|Column#12=Name:Ref-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:11|Column#13=Name:Ref-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:12|Column#14=Name:Pad-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:13|Column#15=Name:Pad-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:14|Column#16=Name:Variation,Fixed:True,Metric:False,Visible:False,Sort:None,Position:15|Column#17=Name:Vgs(th),Fixed:False,Metric:False,Visible:False,Sort:None,Position:59,Type:0|Column#18=Name:LCSC Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:35,Type:0|Column#19=Name:Response Time,Fixed:False,Metric:False,Visible:False,Sort:None,Position:47,Type:0|Column#20=Name:Vbr,Fixed:False,Metric:False,Visible:False,Sort:None,Position:54,Type:0|Column#21=Name:If (Avg),Fixed:False,Metric:False,Visible:False,Sort:None,Position:30,Type:0|Column#22=Name:MPN,Fixed:False,Metric:False,Visible:False,Sort:None,Position:39,Type:0|Column#23=Name:Rated Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:45,Type:0|Column#24=Name:Fuse Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:27,Type:0|Column#25=Name:Power Rating,Fixed:False,Metric:False,Visible:False,Sort:None,Position:43,Type:0|Column#26=Name:DigiKey Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:22,Type:0|Column#27=Name:Frequency Tolerance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:26,Type:0|Column#28=Name:SPL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:49,Type:0|Column#29=Name:Pd (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:41,Type:0|Column#30=Name:Vf (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:57,Type:0|Column#31=Name:Rds(on) (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:46,Type:0|Column#32=Name:If (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:31,Type:0|Column#33=Name:MF,Fixed:False,Metric:False,Visible:False,Sort:None,Position:37,Type:0|Column#34=Name:Idc (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:29,Type:0|Column#35=Name:Irms,Fixed:False,Metric:False,Visible:False,Sort:None,Position:33,Type:0|Column#36=Name:Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:52,Type:0|Column#37=Name:Capacitor Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:17,Type:0|Column#38=Name:Ipp (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:32,Type:0|Column#39=Name:DCR (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:21,Type:0|Column#40=Name:MP,Fixed:False,Metric:False,Visible:False,Sort:None,Position:38,Type:0|Column#41=Name:Frequency,Fixed:False,Metric:False,Visible:False,Sort:None,Position:25,Type:0|Column#42=Name:Current Rating,Fixed:False,Metric:False,Visible:False,Sort:None,Position:20,Type:0|Column#43=Name:Vrwm,Fixed:False,Metric:False,Visible:False,Sort:None,Position:61,Type:0|Column#44=Name:Breaking Capacity,Fixed:False,Metric:False,Visible:False,Sort:None,Position:16,Type:0|Column#45=Name:Vds (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:56,Type:0|Column#46=Name:Vr (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:60,Type:0|Column#47=Name:Load Capacitance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:36,Type:0|Column#48=Name:Channel Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:18,Type:0|Column#49=Name:Temperature Coefficient,Fixed:False,Metric:False,Visible:False,Sort:None,Position:50,Type:0|Column#50=Name:Rated Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:44,Type:0|Column#51=Name:Package,Fixed:False,Metric:False,Visible:False,Sort:None,Position:40,Type:0|Column#52=Name:Value,Fixed:False,Metric:False,Visible:False,Sort:None,Position:53,Type:0|Column#53=Name:Color,Fixed:False,Metric:False,Visible:False,Sort:None,Position:19,Type:0|Column#54=Name:Vf (Typ),Fixed:False,Metric:False,Visible:False,Sort:None,Position:58,Type:0|Column#55=Name:Polarity,Fixed:False,Metric:False,Visible:False,Sort:None,Position:42,Type:0|Column#56=Name:Isat,Fixed:False,Metric:False,Visible:False,Sort:None,Position:34,Type:0|Column#57=Name:ESR,Fixed:False,Metric:False,Visible:False,Sort:None,Position:24,Type:0|Column#58=Name:Vc (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:55,Type:0|Column#59=Name:Direction Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:23,Type:0|Column#60=Name:Id (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:28,Type:0|Column#61=Name:Tolerance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:51,Type:0|Column#62=Name:Ripple Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:48,Type:0|DocumentPath=C:\Users\hieun\Documents\Electronics\Hexapod\PCB\Hexapod_Board\Hexapod_PCB.PcbDoc
 OutputType3=Test Points For Assembly
 OutputName3=Test Point Report
 OutputDocumentPath3=
@@ -762,7 +895,7 @@ OutputDefault8=0
 Configuration8_Name1=ForceUpdateSettings
 Configuration8_Item1=False
 Configuration8_Name2=OutputConfigurationParameter1
-Configuration8_Item2=BoardEdgeRoutToolDia=2000000|GenerateBoardEdgeRout=False|GenerateDrilledSlotsG85=False|GenerateEIADrillFile=False|GenerateSeparatePlatedNonPlatedFiles=True|GenerateSeparateViaTypeFiles=False|GenerateToolsByDrillSymbols=False|NumberOfDecimals=4|NumberOfUnits=4|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Record=DrillView|Units=Metric|ZeroesMode=SuppressTrailingZeroes|DocumentPath=C:\Users\hieun\Documents\Electronics\Hexapod\PCB\Hexapod_Board\Hexapod_PCB.PcbDoc
+Configuration8_Item2=BoardEdgeRoutToolDia=2000000|GenerateBoardEdgeRout=False|GenerateDrilledSlotsG85=True|GenerateEIADrillFile=False|GenerateSeparatePlatedNonPlatedFiles=True|GenerateSeparateViaTypeFiles=False|GenerateToolsByDrillSymbols=False|NumberOfDecimals=4|NumberOfUnits=4|OptimizeChangeLocationCommands=False|OriginPosition=Relative|Record=DrillView|Units=Metric|ZeroesMode=KeepLeadingAndTrailingZeroes|DocumentPath=C:\Users\hieun\Documents\Electronics\Hexapod\PCB\Hexapod_Board\Hexapod_PCB.PcbDoc
 OutputType9=IPC2581
 OutputName9=IPC-2581 Files
 OutputDocumentPath9=
@@ -791,7 +924,7 @@ OutputDefault12=0
 Configuration12_Name1=ForceUpdateSettings
 Configuration12_Item1=False
 Configuration12_Name2=OutputConfigurationParameter1
-Configuration12_Item2=AddToAllLayerClasses.Set= |AddToAllPlots.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|BoardID=SHDPMAVI|CentrePlots=False|DrillDrawingSymbol=GraphicsSymbol|DrillDrawingSymbolSize=500000|EmbeddedApertures=True|FilmBorderSize=10000000|FilmXSize=200000000|FilmYSize=160000000|FlashAllFills=False|FlashPadShapes=True|G54OnApertureChange=False|GenerateDRCRulesFile=False|GenerateDRCRulesFile=False|GenerateReliefShapes=True|GenerateReports=True|GerberUnit=Metric|GerberUnit=Metric|IncludeUnconnectedMidLayerPads=True|LayerClassesMirror.Set= |LayerClassesPlot.Set= |LeadingAndTrailingZeroesMode=SuppressLeadingZeroes|MaxApertureSize=2500000|MergePadAndRegion=False|MinusApertureTolerance=50|MinusApertureTolerance=50|Mirror.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|MirrorDrillDrawingPlots=False|MirrorDrillGuidePlots=False|NoRegularPolygons=False|NumberOfDecimals=4|NumberOfDecimals=4|OptimizeChangeLocationCommands=True|OptimizeChangeLocationCommands=True|OriginPosition=Relative|OutputFormat=Different|Panelize=False|Plot.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray,16777217~1,16842753~1,16842754~1,16842751~1,16973830~1,16973831~1,16973834~1,16973835~1,16973832~1,16973833~1,16973837~1,16908289~1|PlotBoardProfile=True|PlotBoardProfileFileName= |PlotPositivePlaneLayers=False|PlotUsedDrillDrawingLayerPairs=False|PlotUsedDrillGuideLayerPairs=False|PlusApertureTolerance=50|PlusApertureTolerance=50|Record=GerberView|SoftwareArcs=False|Sorted=False|Sorted=False|UncheckPlotDrillDrawingLayerPair0_Backdrill=False|UncheckPlotDrillDrawingLayerPair0_Checked=False|UncheckPlotDrillDrawingLayerPair0_DrillType=Regular|UncheckPlotDrillDrawingLayerPair0_FileName= |UncheckPlotDrillDrawingLayerPair0_HighLayer=Bottom Layer|UncheckPlotDrillDrawingLayerPair0_LowLayer=Top Layer|UncheckPlotDrillGuideLayerPair0_Backdrill=False|UncheckPlotDrillGuideLayerPair0_Checked=False|UncheckPlotDrillGuideLayerPair0_DrillType=Regular|UncheckPlotDrillGuideLayerPair0_FileName= |UncheckPlotDrillGuideLayerPair0_HighLayer=Bottom Layer|UncheckPlotDrillGuideLayerPair0_LowLayer=Top Layer|DocumentPath=C:\Users\hieun\Documents\Electronics\Hexapod\PCB\Hexapod_Board\Hexapod_PCB.PcbDoc
+Configuration12_Item2=AddToAllLayerClasses.Set= |AddToAllPlots.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|BoardID=SHDPMAVI|CentrePlots=False|DrillDrawingSymbol=GraphicsSymbol|DrillDrawingSymbolSize=500000|EmbeddedApertures=True|FilmBorderSize=10000000|FilmXSize=200000000|FilmYSize=160000000|FlashAllFills=False|FlashPadShapes=True|G54OnApertureChange=False|GenerateDRCRulesFile=False|GenerateDRCRulesFile=False|GenerateReliefShapes=True|GenerateReports=False|GerberUnit=Metric|GerberUnit=Metric|IncludeUnconnectedMidLayerPads=False|LayerClassesMirror.Set= |LayerClassesPlot.Set= |LeadingAndTrailingZeroesMode=SuppressLeadingZeroes|MaxApertureSize=2500000|MergePadAndRegion=False|MinusApertureTolerance=50|MinusApertureTolerance=50|Mirror.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|MirrorDrillDrawingPlots=False|MirrorDrillGuidePlots=False|NoRegularPolygons=False|NumberOfDecimals=4|NumberOfDecimals=4|OptimizeChangeLocationCommands=True|OptimizeChangeLocationCommands=True|OriginPosition=Relative|OutputFormat=Different|Panelize=False|Plot.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray,16777217~1,16842751~1,16973830~1,16973834~1,16973835~1,16973832~1,16973833~1,16777218~1,16777219~1|PlotBoardProfile=True|PlotBoardProfileFileName= |PlotPositivePlaneLayers=False|PlotUsedDrillDrawingLayerPairs=False|PlotUsedDrillGuideLayerPairs=False|PlusApertureTolerance=50|PlusApertureTolerance=50|Record=GerberView|SoftwareArcs=False|Sorted=False|Sorted=False|UncheckPlotDrillDrawingLayerPair0_Backdrill=False|UncheckPlotDrillDrawingLayerPair0_Checked=False|UncheckPlotDrillDrawingLayerPair0_DrillType=Regular|UncheckPlotDrillDrawingLayerPair0_FileName= |UncheckPlotDrillDrawingLayerPair0_HighLayer=Bottom Layer|UncheckPlotDrillDrawingLayerPair0_LowLayer=Top Layer|UncheckPlotDrillGuideLayerPair0_Backdrill=False|UncheckPlotDrillGuideLayerPair0_Checked=False|UncheckPlotDrillGuideLayerPair0_DrillType=Regular|UncheckPlotDrillGuideLayerPair0_FileName= |UncheckPlotDrillGuideLayerPair0_HighLayer=Bottom Layer|UncheckPlotDrillGuideLayerPair0_LowLayer=Top Layer|DocumentPath=C:\Users\hieun\Documents\Electronics\Hexapod\PCB\Hexapod_Board\Hexapod_PCB.PcbDoc
 
 [OutputGroup6]
 Name=Report Outputs
@@ -813,15 +946,15 @@ Configuration1_Item3=OpenExported=False|AddToProject=False|ReportBOMViolationsIn
 Configuration1_Name4=GroupOrder
 Configuration1_Item4=
 Configuration1_Name5=SortOrder
-Configuration1_Item5=Manufacturer Part Number 1=Down
+Configuration1_Item5=Designator=Up
 Configuration1_Name6=VisibleOrder
-Configuration1_Item6=Line #=53|Comment=100|Description=100|Designator=77|Quantity=66|Manufacturer 1=99|Manufacturer Part Number 1=166|Manufacturer Lifecycle 1=142|Supplier 1=72|Supplier Part Number 1=138|Supplier Unit Price 1=122|Supplier Subtotal 1=116
+Configuration1_Item6=Line #=53|Comment=201|Value=110|Designator=659|Quantity=57|LCSC Part Number=105|Tolerance=71|Temperature Coefficient=145
 Configuration1_Name7=VisibleOrder_Base
-Configuration1_Item7=Line #=53|Comment=100|Description=100|Designator=77|Quantity=66|Manufacturer 1=99|Manufacturer Part Number 1=166|Manufacturer Lifecycle 1=142|Supplier 1=72|Supplier Part Number 1=138|Supplier Unit Price 1=122|Supplier Subtotal 1=116
+Configuration1_Item7=Line #=53|Comment=201|Value=110|Designator=659|Quantity=57|LCSC Part Number=105|Tolerance=71|Temperature Coefficient=145
 Configuration1_Name8=VisibleOrder_Consolidated
-Configuration1_Item8=Line #=100|Comment=100|Description=100|Designator=100|Quantity=100|Manufacturer 1=99|Manufacturer Part Number 1=166|Manufacturer Lifecycle 1=142|Supplier 1=72|Supplier Part Number 1=138|Supplier Unit Price 1=122|Supplier Subtotal 1=116|Quantity@STANDARD=100|Price@STANDARD=100|Quantity@LITE=100|Price@LITE=100
+Configuration1_Item8=Line #=54|Comment=100|Description=100|Designator=100|Quantity=67|Manufacturer 1=99|Manufacturer Part Number 1=166|Manufacturer Lifecycle 1=142|Supplier 1=72|Supplier Part Number 1=138|Supplier Unit Price 1=122|Supplier Subtotal 1=116|Quantity@STANDARD=105|Price@STANDARD=112|Quantity@LITE=69|Price@LITE=76
 Configuration1_Name9=VisibleOrder_Flat
-Configuration1_Item9=Line #=100|Comment=100|Description=100|Designator=100|Manufacturer 1=99|Manufacturer Part Number 1=166|Manufacturer Lifecycle 1=142|Supplier 1=72|Supplier Part Number 1=138|Supplier Unit Price 1=122|Supplier Subtotal 1=116
+Configuration1_Item9=Line #=54|Comment=100|Description=100|Designator=80|Manufacturer 1=99|Manufacturer Part Number 1=166|Manufacturer Lifecycle 1=142|Supplier 1=72|Supplier Part Number 1=138|Supplier Unit Price 1=122|Supplier Subtotal 1=116
 OutputType2=BOM_ReportCompare
 OutputName2=BOM Compare
 OutputDocumentPath2=
@@ -1564,4 +1697,7 @@ Configuration_Name10=OutputConfigurationParameter10
 Configuration_Item10=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|DrillType=Regular|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=Mechanical13|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer|DocumentPath=C:\Users\hieun\Documents\Electronics\Hexapod\PCB\Hexapod_Board\Hexapod_PCB.PcbDoc
 Configuration_Name11=OutputConfigurationParameter11
 Configuration_Item11=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|DrillType=Regular|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=Mechanical15|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer|DocumentPath=C:\Users\hieun\Documents\Electronics\Hexapod\PCB\Hexapod_Board\Hexapod_PCB.PcbDoc
+
+[Parameter Manager Custom Column Order]
+<Schematic>="LCSC Part Number",Value,"Rated Voltage","Temperature Coefficient",MPN,"Breaking Capacity","Capacitor Type","Channel Type","Current Rating","DCR (Max)","DigiKey Part Number","Direction Type",ESR,Frequency,"Frequency Tolerance","Fuse Type","Id (Max)","Idc (Max)","If (Avg)","If (Max)","Ipp (Max)",Irms,Isat,"Load Capacitance",MF,MP,Package,"Pd (Max)",Polarity,"Power Rating","Rated Current","Rds(on) (Max)","Response Time","Ripple Current",SPL,Tolerance,Type,Vbr,"Vc (Max)","Vds (Max)","Vf (Max)","Vf (Typ)",Vgs(th),"Vr (Max)",Vrwm,Color
 

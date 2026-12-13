@@ -34,3 +34,11 @@ Project Outputs*/
 # ==============================
 # Uncomment the line below if you don't want to track the downloaded .zip files in libs/ and docs/
 # *.zip
+
+# ==============================
+# Keep the exported netlist (*.net above is for PSpice)
+# ==============================
+!PCB/RevA_outputs/03_netlist/*.NET
+
+# Office lock files
+~$*
