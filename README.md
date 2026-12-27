@@ -12,6 +12,10 @@ and is used here for personal, non-commercial purposes; only the electronics are
 > passed ERC/DRC and a full design review, and were ordered from JLCPCB (5 PCBs, 2–3 assembled).
 > Next: board bring-up (EVT), firmware and walking tests on the chassis.
 
+| 3D Render (Top) | 2D PCB Layout |
+| :---: | :---: |
+| ![Hexapod Controller Rev A 3D render](docs/renders/rev_a_pcb_3d.png) | ![Hexapod Controller Rev A 2D PCB layout](docs/renders/rev_a_pcb_2d.png) |
+
 ## Key features
 
 | | |
@@ -32,7 +36,8 @@ Hexapod/
 ├── README.md
 ├── docs/
 │   ├── design/          Design documentation (export of the Notion NPI doc, Rev 1.0: .md + .pdf)
-│   └── datasheets/      Datasheets of the key parts and the Nucleo reference board
+│   ├── datasheets/      Datasheets of the key parts and the Nucleo reference board
+│   └── renders/         Rev A 3D and 2D PCB renders
 └── PCB/
     ├── Hexapod_Board/   Altium Designer project (open Hexapod_Board.PrjPcb)
     ├── RevA_outputs/    Rev A release package, as ordered
